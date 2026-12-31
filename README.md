@@ -1,7 +1,7 @@
-# ttt-unpack
+# Dragon Ball Z Tenkaichi Tag Team (PSP) – PACKFILE.BIN extractor
 
 Extractor for `PSP_GAME/USRDIR/PACKFILE.BIN` of **Dragon Ball Z Tenkaichi Tag Team**
-(PSP: Japanese release *Dragon Ball Tag VS* ULJS00311, US ULUS10537, EU ULES01456).
+(PSP: Japanese release *Dragon Ball Tag VS* *ドラゴンボール タッグバーサス* ULJS00311, US ULUS10537, EU ULES01456).
 
 It unpacks every entry of the PACKFILE (14097 entries, with their nested archives) into
 sorted folders and gives every file a descriptive name: characters, stages, voices by
