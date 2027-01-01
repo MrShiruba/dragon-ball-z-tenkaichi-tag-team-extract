@@ -4,3 +4,5 @@ packfile_out/
 *.BIN
 sample*.bin
 .pytest_cache/
+*.zip
+changes.txt

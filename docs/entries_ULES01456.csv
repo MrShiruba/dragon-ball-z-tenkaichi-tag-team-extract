@@ -8,7 +8,7 @@ id;name;type;offset;size
 00001_004;font_11px;fnt;433280;11712
 00001_005;font_10px;fnt;444992;10688
 00001_006;button_icons;tex;455680;12928
-00001_007;;png;468608;16832
+00001_007;game_logo;png;468608;16832
 00001_008;loading_screen;tex;485440;17536
 00001_009;goku_l_goku_r;ags;502976;4928
 00001_010;goku_l_goku_r;rhg;507904;66816
@@ -704,7 +704,7 @@ id;name;type;offset;size
 00002_004;font_11px;fnt;441344;11712
 00002_005;font_10px;fnt;453056;10688
 00002_006;button_icons;tex;463744;12928
-00002_007;;png;476672;16832
+00002_007;game_logo;png;476672;16832
 00002_008;loading_screen;tex;493504;17536
 00002_009;goku_l_goku_r;ags;511040;4928
 00002_010;goku_l_goku_r;rhg;515968;66816
@@ -1400,7 +1400,7 @@ id;name;type;offset;size
 00003_004;font_11px;fnt;474304;11712
 00003_005;font_10px;fnt;486016;10688
 00003_006;button_icons;tex;496704;12928
-00003_007;;png;509632;16832
+00003_007;game_logo;png;509632;16832
 00003_008;loading_screen;tex;526464;17536
 00003_009;goku_l_goku_r;ags;544000;4928
 00003_010;goku_l_goku_r;rhg;548928;66816
@@ -2096,7 +2096,7 @@ id;name;type;offset;size
 00004_004;font_11px;fnt;478080;11712
 00004_005;font_10px;fnt;489792;10688
 00004_006;button_icons;tex;500480;12928
-00004_007;;png;513408;16832
+00004_007;game_logo;png;513408;16832
 00004_008;loading_screen;tex;530240;17536
 00004_009;goku_l_goku_r;ags;547776;4928
 00004_010;goku_l_goku_r;rhg;552704;66816
@@ -2792,7 +2792,7 @@ id;name;type;offset;size
 00005_004;font_11px;fnt;448768;11712
 00005_005;font_10px;fnt;460480;10688
 00005_006;button_icons;tex;471168;12928
-00005_007;;png;484096;16832
+00005_007;game_logo;png;484096;16832
 00005_008;loading_screen;tex;500928;17536
 00005_009;goku_l_goku_r;ags;518464;4928
 00005_010;goku_l_goku_r;rhg;523392;66816
@@ -3488,7 +3488,7 @@ id;name;type;offset;size
 00011;install_data_script;bbq;9068544;190
 00012;title_module;elf;9070592;59468
 00013;title;archive;9132032;423860
-00013_000;;archive;192;117184
+00013_000;sounds;archive;192;117184
 00013_000_000;sounds;pbd;64;114816
 00013_000_001;sounds;phd;114880;2304
 00013_001;push_button_copyright_title_demo;ags;117376;20224
@@ -3538,7 +3538,7 @@ id;name;type;offset;size
 00015_008;installtext_fr;rhg;131712;16704
 00015_009;installtext_de;rhg;148416;16704
 00015_010;installtext_it;rhg;165120;16704
-00015_011;;archive;181824;178560
+00015_011;button_guide;archive;181824;178560
 00015_011_000;open_normal_close;ags;128;1600
 00015_011_001;open_normal_close;rhg;1728;64
 00015_011_002;text_color;ags;1792;11264
@@ -3557,7 +3557,7 @@ id;name;type;offset;size
 00015_011_015;text_it;rhg;167744;10816
 00016;main_module;elf;9639936;13792
 00017;main;archive;9654272;447050
-00017_000;;archive;128;117184
+00017_000;sounds;archive;128;117184
 00017_000_000;sounds;pbd;64;114816
 00017_000_001;sounds;phd;114880;2304
 00017_001;chara_gohan_chara_goku_menu;ags;117312;27456
@@ -3582,7 +3582,7 @@ id;name;type;offset;size
 00017_020;main_fr;rhg;1518464;11712
 00017_021;main_de;rhg;1530176;11712
 00017_022;main_it;rhg;1541888;11712
-00017_023;;archive;1553600;178560
+00017_023;button_guide;archive;1553600;178560
 00017_023_000;open_normal_close;ags;128;1600
 00017_023_001;open_normal_close;rhg;1728;64
 00017_023_002;text_color;ags;1792;11264
@@ -3599,7 +3599,7 @@ id;name;type;offset;size
 00017_023_013;text_fr;rhg;131904;11328
 00017_023_014;text_de;rhg;143232;24512
 00017_023_015;text_it;rhg;167744;10816
-00017_024;;archive;1732160;33600
+00017_024;dpoint_counter;archive;1732160;33600
 00017_024_000;position_b_position_a_dpoint;ags;64;5248
 00017_024_001;position_b_position_a_dpoint;rhg;5312;5376
 00017_024_002;point;ags;10688;6336
@@ -3608,7 +3608,7 @@ id;name;type;offset;size
 00017_024_005;point;rhg;24960;1344
 00017_024_006;point;ags;26304;5952
 00017_024_007;point_jp;rhg;32256;1344
-00017_025;;archive;1765760;10432
+00017_025;player_name;archive;1765760;10432
 00017_025_000;name_playername;ags;64;4992
 00017_025_001;name_playername_jp;rhg;5056;5376
 00017_026;text;tbl;1776192;6592
@@ -3638,7 +3638,7 @@ id;name;type;offset;size
 00021_019;main_fr;rhg;1137856;11712
 00021_020;main_de;rhg;1149568;11712
 00021_021;main_it;rhg;1161280;11712
-00021_022;;archive;1172992;178560
+00021_022;button_guide;archive;1172992;178560
 00021_022_000;open_normal_close;ags;128;1600
 00021_022_001;open_normal_close;rhg;1728;64
 00021_022_002;text_color;ags;1792;11264
@@ -3698,7 +3698,7 @@ id;name;type;offset;size
 00021_063;text_red_text_white;rhg;4322880;9472
 00021_064;inst_button;ags;4332352;4352
 00021_065;inst_button;rhg;4336704;66816
-00021_066;;archive;4403520;10432
+00021_066;player_name;archive;4403520;10432
 00021_066_000;name_playername;ags;64;4992
 00021_066_001;name_playername_jp;rhg;5056;5376
 00021_067;cursor;ags;4413952;1472
@@ -3708,12 +3708,12 @@ id;name;type;offset;size
 00023;free_battle_module;elf;11014144;10784
 00024;free_battle_jp;empty;11026432;0
 00025;free_battle_en;archive;11026432;2761701
-00025_000;;archive;128;117184
+00025_000;sounds;archive;128;117184
 00025_000_000;sounds;pbd;64;114816
 00025_000_001;sounds;phd;114880;2304
 00025_001;head_guide;ags;117312;640
 00025_002;head_guide;rhg;117952;64
-00025_003;;archive;118016;625024
+00025_003;loading_scene;archive;118016;625024
 00025_003_000;head_guide;ags;64;4032
 00025_003_001;head_guide;rhg;4096;5376
 00025_003_002;open_normal;ags;9472;832
@@ -3728,7 +3728,7 @@ id;name;type;offset;size
 00025_007;chr_sel_robby_map_sel;rhg;782784;30464
 00025_008;main;ags;813248;640
 00025_009;main;rhg;813888;11712
-00025_010;;archive;825600;119744
+00025_010;button_guide;archive;825600;119744
 00025_010_000;open_normal_close;ags;128;1600
 00025_010_001;open_normal_close;rhg;1728;64
 00025_010_002;text_color;ags;1792;11264
@@ -3745,7 +3745,7 @@ id;name;type;offset;size
 00025_010_013;text_fr;rhg;108416;11328
 00025_010_014;;empty;119744;0
 00025_010_015;;empty;119744;0
-00025_011;;archive;945344;5299072
+00025_011;character_select;archive;945344;5299072
 00025_011_000;menu_guide_head;ags;1088;7040
 00025_011_001;menu_guide_head;rhg;8128;64
 00025_011_002;main;ags;8192;1024
@@ -4001,7 +4001,7 @@ id;name;type;offset;size
 00025_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00025_011_253;random_portrait;rhg;5247552;49152
 00025_011_254;random_icon;rhg;5296704;2368
-00025_012;;archive;6244416;844544
+00025_012;stage_select;archive;6244416;844544
 00025_012_000;change_return_stage_thumb_l;ags;128;9664
 00025_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00025_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -4022,7 +4022,7 @@ id;name;type;offset;size
 00025_012_017;icon_senzu;rhg;821824;12352
 00025_012_018;senzu;ags;834176;5952
 00025_012_019;senzu_jp;rhg;840128;4416
-00025_013;;archive;7088960;113536
+00025_013;player_slots;archive;7088960;113536
 00025_013_000;menu_guide_head;ags;64;6016
 00025_013_001;menu_guide_head;rhg;6080;64
 00025_013_002;a_b_question;ags;6144;5888
@@ -4033,7 +4033,7 @@ id;name;type;offset;size
 00025_013_007;on_off;rhg;101824;3328
 00025_013_008;com;ags;105152;3008
 00025_013_009;com_jp;rhg;108160;5376
-00025_014;;archive;7202496;1110336
+00025_014;ability_points;archive;7202496;1110336
 00025_014_000;icon_chara_name_customize_name;ags;320;10624
 00025_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00025_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -4110,12 +4110,12 @@ id;name;type;offset;size
 00025_014_073;open_normal;rhg;1083648;2112
 00025_014_074;text;tbl;1085760;24576
 00026;free_battle_es;archive;13789184;2770934
-00026_000;;archive;128;117184
+00026_000;sounds;archive;128;117184
 00026_000_000;sounds;pbd;64;114816
 00026_000_001;sounds;phd;114880;2304
 00026_001;head_guide;ags;117312;640
 00026_002;head_guide;rhg;117952;64
-00026_003;;archive;118016;625024
+00026_003;loading_scene;archive;118016;625024
 00026_003_000;head_guide;ags;64;4032
 00026_003_001;head_guide;rhg;4096;5376
 00026_003_002;open_normal;ags;9472;832
@@ -4130,7 +4130,7 @@ id;name;type;offset;size
 00026_007;chr_sel_robby_map_sel;rhg;782784;35584
 00026_008;main;ags;818368;640
 00026_009;main;rhg;819008;11712
-00026_010;;archive;830720;119744
+00026_010;button_guide;archive;830720;119744
 00026_010_000;open_normal_close;ags;128;1600
 00026_010_001;open_normal_close;rhg;1728;64
 00026_010_002;text_color;ags;1792;11264
@@ -4147,7 +4147,7 @@ id;name;type;offset;size
 00026_010_013;text_fr;rhg;108416;11328
 00026_010_014;;empty;119744;0
 00026_010_015;;empty;119744;0
-00026_011;;archive;950464;5299072
+00026_011;character_select;archive;950464;5299072
 00026_011_000;menu_guide_head;ags;1088;7040
 00026_011_001;menu_guide_head;rhg;8128;64
 00026_011_002;main;ags;8192;1024
@@ -4403,7 +4403,7 @@ id;name;type;offset;size
 00026_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00026_011_253;random_portrait;rhg;5247552;49152
 00026_011_254;random_icon;rhg;5296704;2368
-00026_012;;archive;6249536;844544
+00026_012;stage_select;archive;6249536;844544
 00026_012_000;change_return_stage_thumb_l;ags;128;9664
 00026_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00026_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -4424,7 +4424,7 @@ id;name;type;offset;size
 00026_012_017;icon_senzu;rhg;821824;12352
 00026_012_018;senzu;ags;834176;5952
 00026_012_019;senzu_jp;rhg;840128;4416
-00026_013;;archive;7094080;113536
+00026_013;player_slots;archive;7094080;113536
 00026_013_000;menu_guide_head;ags;64;6016
 00026_013_001;menu_guide_head;rhg;6080;64
 00026_013_002;a_b_question;ags;6144;5888
@@ -4435,7 +4435,7 @@ id;name;type;offset;size
 00026_013_007;on_off;rhg;101824;3328
 00026_013_008;com;ags;105152;3008
 00026_013_009;com_jp;rhg;108160;5376
-00026_014;;archive;7207616;1115072
+00026_014;ability_points;archive;7207616;1115072
 00026_014_000;icon_chara_name_customize_name;ags;320;10624
 00026_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00026_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -4512,12 +4512,12 @@ id;name;type;offset;size
 00026_014_073;open_normal;rhg;1083648;2880
 00026_014_074;text;tbl;1086528;28544
 00027;free_battle_fr;archive;16560128;2782394
-00027_000;;archive;128;117184
+00027_000;sounds;archive;128;117184
 00027_000_000;sounds;pbd;64;114816
 00027_000_001;sounds;phd;114880;2304
 00027_001;head_guide;ags;117312;640
 00027_002;head_guide;rhg;117952;64
-00027_003;;archive;118016;625024
+00027_003;loading_scene;archive;118016;625024
 00027_003_000;head_guide;ags;64;4032
 00027_003_001;head_guide;rhg;4096;5376
 00027_003_002;open_normal;ags;9472;832
@@ -4532,7 +4532,7 @@ id;name;type;offset;size
 00027_007;chr_sel_robby_map_sel;rhg;782784;40832
 00027_008;main;ags;823616;640
 00027_009;main;rhg;824256;11712
-00027_010;;archive;835968;178560
+00027_010;button_guide;archive;835968;178560
 00027_010_000;open_normal_close;ags;128;1600
 00027_010_001;open_normal_close;rhg;1728;64
 00027_010_002;text_color;ags;1792;11264
@@ -4549,7 +4549,7 @@ id;name;type;offset;size
 00027_010_013;text_fr;rhg;131904;11328
 00027_010_014;text_de;rhg;143232;24512
 00027_010_015;text_it;rhg;167744;10816
-00027_011;;archive;1014528;5299072
+00027_011;character_select;archive;1014528;5299072
 00027_011_000;menu_guide_head;ags;1088;7040
 00027_011_001;menu_guide_head;rhg;8128;64
 00027_011_002;main;ags;8192;1024
@@ -4805,7 +4805,7 @@ id;name;type;offset;size
 00027_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00027_011_253;random_portrait;rhg;5247552;49152
 00027_011_254;random_icon;rhg;5296704;2368
-00027_012;;archive;6313600;844544
+00027_012;stage_select;archive;6313600;844544
 00027_012_000;change_return_stage_thumb_l;ags;128;9664
 00027_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00027_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -4826,7 +4826,7 @@ id;name;type;offset;size
 00027_012_017;icon_senzu;rhg;821824;12352
 00027_012_018;senzu;ags;834176;5952
 00027_012_019;senzu_jp;rhg;840128;4416
-00027_013;;archive;7158144;113536
+00027_013;player_slots;archive;7158144;113536
 00027_013_000;menu_guide_head;ags;64;6016
 00027_013_001;menu_guide_head;rhg;6080;64
 00027_013_002;a_b_question;ags;6144;5888
@@ -4837,7 +4837,7 @@ id;name;type;offset;size
 00027_013_007;on_off;rhg;101824;3328
 00027_013_008;com;ags;105152;3008
 00027_013_009;com_jp;rhg;108160;5376
-00027_014;;archive;7271680;1122816
+00027_014;ability_points;archive;7271680;1122816
 00027_014_000;icon_chara_name_customize_name;ags;320;10624
 00027_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00027_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -4914,12 +4914,12 @@ id;name;type;offset;size
 00027_014_073;open_normal;rhg;1092800;2112
 00027_014_074;text;tbl;1094912;27904
 00028;free_battle_de;archive;19343360;2776278
-00028_000;;archive;128;117184
+00028_000;sounds;archive;128;117184
 00028_000_000;sounds;pbd;64;114816
 00028_000_001;sounds;phd;114880;2304
 00028_001;head_guide;ags;117312;640
 00028_002;head_guide;rhg;117952;64
-00028_003;;archive;118016;625024
+00028_003;loading_scene;archive;118016;625024
 00028_003_000;head_guide;ags;64;4032
 00028_003_001;head_guide;rhg;4096;5376
 00028_003_002;open_normal;ags;9472;832
@@ -4934,7 +4934,7 @@ id;name;type;offset;size
 00028_007;chr_sel_robby_map_sel;rhg;782784;30464
 00028_008;main;ags;813248;640
 00028_009;main;rhg;813888;11712
-00028_010;;archive;825600;178560
+00028_010;button_guide;archive;825600;178560
 00028_010_000;open_normal_close;ags;128;1600
 00028_010_001;open_normal_close;rhg;1728;64
 00028_010_002;text_color;ags;1792;11264
@@ -4951,7 +4951,7 @@ id;name;type;offset;size
 00028_010_013;text_fr;rhg;131904;11328
 00028_010_014;text_de;rhg;143232;24512
 00028_010_015;text_it;rhg;167744;10816
-00028_011;;archive;1004160;5299072
+00028_011;character_select;archive;1004160;5299072
 00028_011_000;menu_guide_head;ags;1088;7040
 00028_011_001;menu_guide_head;rhg;8128;64
 00028_011_002;main;ags;8192;1024
@@ -5207,7 +5207,7 @@ id;name;type;offset;size
 00028_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00028_011_253;random_portrait;rhg;5247552;49152
 00028_011_254;random_icon;rhg;5296704;2368
-00028_012;;archive;6303232;844544
+00028_012;stage_select;archive;6303232;844544
 00028_012_000;change_return_stage_thumb_l;ags;128;9664
 00028_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00028_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -5228,7 +5228,7 @@ id;name;type;offset;size
 00028_012_017;icon_senzu;rhg;821824;12352
 00028_012_018;senzu;ags;834176;5952
 00028_012_019;senzu_jp;rhg;840128;4416
-00028_013;;archive;7147776;113536
+00028_013;player_slots;archive;7147776;113536
 00028_013_000;menu_guide_head;ags;64;6016
 00028_013_001;menu_guide_head;rhg;6080;64
 00028_013_002;a_b_question;ags;6144;5888
@@ -5239,7 +5239,7 @@ id;name;type;offset;size
 00028_013_007;on_off;rhg;101824;3328
 00028_013_008;com;ags;105152;3008
 00028_013_009;com_jp;rhg;108160;5376
-00028_014;;archive;7261312;1114560
+00028_014;ability_points;archive;7261312;1114560
 00028_014_000;icon_chara_name_customize_name;ags;320;10624
 00028_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00028_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -5316,12 +5316,12 @@ id;name;type;offset;size
 00028_014_073;open_normal;rhg;1083648;2880
 00028_014_074;text;tbl;1086528;28032
 00029;free_battle_it;archive;22120448;2783134
-00029_000;;archive;128;117184
+00029_000;sounds;archive;128;117184
 00029_000_000;sounds;pbd;64;114816
 00029_000_001;sounds;phd;114880;2304
 00029_001;head_guide;ags;117312;640
 00029_002;head_guide;rhg;117952;64
-00029_003;;archive;118016;625024
+00029_003;loading_scene;archive;118016;625024
 00029_003_000;head_guide;ags;64;4032
 00029_003_001;head_guide;rhg;4096;5376
 00029_003_002;open_normal;ags;9472;832
@@ -5336,7 +5336,7 @@ id;name;type;offset;size
 00029_007;chr_sel_robby_map_sel;rhg;782784;35584
 00029_008;main;ags;818368;640
 00029_009;main;rhg;819008;11712
-00029_010;;archive;830720;178560
+00029_010;button_guide;archive;830720;178560
 00029_010_000;open_normal_close;ags;128;1600
 00029_010_001;open_normal_close;rhg;1728;64
 00029_010_002;text_color;ags;1792;11264
@@ -5353,7 +5353,7 @@ id;name;type;offset;size
 00029_010_013;text_fr;rhg;131904;11328
 00029_010_014;text_de;rhg;143232;24512
 00029_010_015;text_it;rhg;167744;10816
-00029_011;;archive;1009280;5299072
+00029_011;character_select;archive;1009280;5299072
 00029_011_000;menu_guide_head;ags;1088;7040
 00029_011_001;menu_guide_head;rhg;8128;64
 00029_011_002;main;ags;8192;1024
@@ -5609,7 +5609,7 @@ id;name;type;offset;size
 00029_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00029_011_253;random_portrait;rhg;5247552;49152
 00029_011_254;random_icon;rhg;5296704;2368
-00029_012;;archive;6308352;844544
+00029_012;stage_select;archive;6308352;844544
 00029_012_000;change_return_stage_thumb_l;ags;128;9664
 00029_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00029_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -5630,7 +5630,7 @@ id;name;type;offset;size
 00029_012_017;icon_senzu;rhg;821824;12352
 00029_012_018;senzu;ags;834176;5952
 00029_012_019;senzu_jp;rhg;840128;4416
-00029_013;;archive;7152896;113536
+00029_013;player_slots;archive;7152896;113536
 00029_013_000;menu_guide_head;ags;64;6016
 00029_013_001;menu_guide_head;rhg;6080;64
 00029_013_002;a_b_question;ags;6144;5888
@@ -5641,7 +5641,7 @@ id;name;type;offset;size
 00029_013_007;on_off;rhg;101824;3328
 00029_013_008;com;ags;105152;3008
 00029_013_009;com_jp;rhg;108160;5376
-00029_014;;archive;7266432;1123456
+00029_014;ability_points;archive;7266432;1123456
 00029_014_000;icon_chara_name_customize_name;ags;320;10624
 00029_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00029_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -5742,7 +5742,7 @@ id;name;type;offset;size
 00032_019;main_fr;rhg;795456;11712
 00032_020;main_de;rhg;807168;11712
 00032_021;main_it;rhg;818880;11712
-00032_022;;archive;830592;178560
+00032_022;button_guide;archive;830592;178560
 00032_022_000;open_normal_close;ags;128;1600
 00032_022_001;open_normal_close;rhg;1728;64
 00032_022_002;text_color;ags;1792;11264
@@ -5771,10 +5771,10 @@ id;name;type;offset;size
 00035;battle_100_en;archive;25290752;2594390
 00035_000;course_layout;dat;256;5248
 00035_001;opponents;dat;5504;8832
-00035_002;;archive;14336;117184
+00035_002;sounds;archive;14336;117184
 00035_002_000;sounds;pbd;64;114816
 00035_002_001;sounds;phd;114880;2304
-00035_003;;archive;131520;5299072
+00035_003;character_select;archive;131520;5299072
 00035_003_000;menu_guide_head;ags;1088;7040
 00035_003_001;menu_guide_head;rhg;8128;64
 00035_003_002;main;ags;8192;1024
@@ -6030,7 +6030,7 @@ id;name;type;offset;size
 00035_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00035_003_253;random_portrait;rhg;5247552;49152
 00035_003_254;random_icon;rhg;5296704;2368
-00035_004;;archive;5430592;113536
+00035_004;player_slots;archive;5430592;113536
 00035_004_000;menu_guide_head;ags;64;6016
 00035_004_001;menu_guide_head;rhg;6080;64
 00035_004_002;a_b_question;ags;6144;5888
@@ -6083,7 +6083,7 @@ id;name;type;offset;size
 00035_044;main;rhg;6977536;11712
 00035_045;chr_sel_robby_map_sel;ags;6989248;1728
 00035_046;chr_sel_robby_map_sel;rhg;6990976;30464
-00035_047;;archive;7021440;119744
+00035_047;button_guide;archive;7021440;119744
 00035_047_000;open_normal_close;ags;128;1600
 00035_047_001;open_normal_close;rhg;1728;64
 00035_047_002;text_color;ags;1792;11264
@@ -6104,7 +6104,7 @@ id;name;type;offset;size
 00035_049;ok_window;rhg;7156480;48512
 00035_050;bg;ags;7204992;640
 00035_051;bg;rhg;7205632;66816
-00035_052;;archive;7272448;1110336
+00035_052;ability_points;archive;7272448;1110336
 00035_052_000;icon_chara_name_customize_name;ags;320;10624
 00035_052_001;icon_chara_name_customize_name;rhg;10944;9472
 00035_052_002;thumb_s_question_notuse;ags;20416;45312
@@ -6183,10 +6183,10 @@ id;name;type;offset;size
 00036;battle_100_es;archive;27885568;2616417
 00036_000;course_layout;dat;256;5248
 00036_001;opponents;dat;5504;8832
-00036_002;;archive;14336;117184
+00036_002;sounds;archive;14336;117184
 00036_002_000;sounds;pbd;64;114816
 00036_002_001;sounds;phd;114880;2304
-00036_003;;archive;131520;5299072
+00036_003;character_select;archive;131520;5299072
 00036_003_000;menu_guide_head;ags;1088;7040
 00036_003_001;menu_guide_head;rhg;8128;64
 00036_003_002;main;ags;8192;1024
@@ -6442,7 +6442,7 @@ id;name;type;offset;size
 00036_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00036_003_253;random_portrait;rhg;5247552;49152
 00036_003_254;random_icon;rhg;5296704;2368
-00036_004;;archive;5430592;113536
+00036_004;player_slots;archive;5430592;113536
 00036_004_000;menu_guide_head;ags;64;6016
 00036_004_001;menu_guide_head;rhg;6080;64
 00036_004_002;a_b_question;ags;6144;5888
@@ -6495,7 +6495,7 @@ id;name;type;offset;size
 00036_044;main;rhg;6977536;11712
 00036_045;chr_sel_robby_map_sel;ags;6989248;1728
 00036_046;chr_sel_robby_map_sel;rhg;6990976;35584
-00036_047;;archive;7026560;178560
+00036_047;button_guide;archive;7026560;178560
 00036_047_000;open_normal_close;ags;128;1600
 00036_047_001;open_normal_close;rhg;1728;64
 00036_047_002;text_color;ags;1792;11264
@@ -6516,7 +6516,7 @@ id;name;type;offset;size
 00036_049;ok_window;rhg;7220416;48512
 00036_050;bg;ags;7268928;640
 00036_051;bg;rhg;7269568;66816
-00036_052;;archive;7336384;1115072
+00036_052;ability_points;archive;7336384;1115072
 00036_052_000;icon_chara_name_customize_name;ags;320;10624
 00036_052_001;icon_chara_name_customize_name;rhg;10944;9472
 00036_052_002;thumb_s_question_notuse;ags;20416;45312
@@ -6595,10 +6595,10 @@ id;name;type;offset;size
 00037;battle_100_fr;archive;30502912;2616880
 00037_000;course_layout;dat;256;5248
 00037_001;opponents;dat;5504;8832
-00037_002;;archive;14336;117184
+00037_002;sounds;archive;14336;117184
 00037_002_000;sounds;pbd;64;114816
 00037_002_001;sounds;phd;114880;2304
-00037_003;;archive;131520;5299072
+00037_003;character_select;archive;131520;5299072
 00037_003_000;menu_guide_head;ags;1088;7040
 00037_003_001;menu_guide_head;rhg;8128;64
 00037_003_002;main;ags;8192;1024
@@ -6854,7 +6854,7 @@ id;name;type;offset;size
 00037_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00037_003_253;random_portrait;rhg;5247552;49152
 00037_003_254;random_icon;rhg;5296704;2368
-00037_004;;archive;5430592;113536
+00037_004;player_slots;archive;5430592;113536
 00037_004_000;menu_guide_head;ags;64;6016
 00037_004_001;menu_guide_head;rhg;6080;64
 00037_004_002;a_b_question;ags;6144;5888
@@ -6907,7 +6907,7 @@ id;name;type;offset;size
 00037_044;main;rhg;6977536;11712
 00037_045;chr_sel_robby_map_sel;ags;6989248;1728
 00037_046;chr_sel_robby_map_sel;rhg;6990976;40832
-00037_047;;archive;7031808;178560
+00037_047;button_guide;archive;7031808;178560
 00037_047_000;open_normal_close;ags;128;1600
 00037_047_001;open_normal_close;rhg;1728;64
 00037_047_002;text_color;ags;1792;11264
@@ -6928,7 +6928,7 @@ id;name;type;offset;size
 00037_049;ok_window;rhg;7225664;48512
 00037_050;bg;ags;7274176;640
 00037_051;bg;rhg;7274816;66816
-00037_052;;archive;7341632;1122816
+00037_052;ability_points;archive;7341632;1122816
 00037_052_000;icon_chara_name_customize_name;ags;320;10624
 00037_052_001;icon_chara_name_customize_name;rhg;10944;9472
 00037_052_002;thumb_s_question_notuse;ags;20416;45312
@@ -7007,10 +7007,10 @@ id;name;type;offset;size
 00038;battle_100_de;archive;33120256;2611850
 00038_000;course_layout;dat;256;5248
 00038_001;opponents;dat;5504;8832
-00038_002;;archive;14336;117184
+00038_002;sounds;archive;14336;117184
 00038_002_000;sounds;pbd;64;114816
 00038_002_001;sounds;phd;114880;2304
-00038_003;;archive;131520;5299072
+00038_003;character_select;archive;131520;5299072
 00038_003_000;menu_guide_head;ags;1088;7040
 00038_003_001;menu_guide_head;rhg;8128;64
 00038_003_002;main;ags;8192;1024
@@ -7266,7 +7266,7 @@ id;name;type;offset;size
 00038_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00038_003_253;random_portrait;rhg;5247552;49152
 00038_003_254;random_icon;rhg;5296704;2368
-00038_004;;archive;5430592;113536
+00038_004;player_slots;archive;5430592;113536
 00038_004_000;menu_guide_head;ags;64;6016
 00038_004_001;menu_guide_head;rhg;6080;64
 00038_004_002;a_b_question;ags;6144;5888
@@ -7319,7 +7319,7 @@ id;name;type;offset;size
 00038_044;main;rhg;6977536;11712
 00038_045;chr_sel_robby_map_sel;ags;6989248;1728
 00038_046;chr_sel_robby_map_sel;rhg;6990976;30464
-00038_047;;archive;7021440;178560
+00038_047;button_guide;archive;7021440;178560
 00038_047_000;open_normal_close;ags;128;1600
 00038_047_001;open_normal_close;rhg;1728;64
 00038_047_002;text_color;ags;1792;11264
@@ -7340,7 +7340,7 @@ id;name;type;offset;size
 00038_049;ok_window;rhg;7215296;48512
 00038_050;bg;ags;7263808;640
 00038_051;bg;rhg;7264448;66816
-00038_052;;archive;7331264;1114560
+00038_052;ability_points;archive;7331264;1114560
 00038_052_000;icon_chara_name_customize_name;ags;320;10624
 00038_052_001;icon_chara_name_customize_name;rhg;10944;9472
 00038_052_002;thumb_s_question_notuse;ags;20416;45312
@@ -7419,10 +7419,10 @@ id;name;type;offset;size
 00039;battle_100_it;archive;35733504;2617262
 00039_000;course_layout;dat;256;5248
 00039_001;opponents;dat;5504;8832
-00039_002;;archive;14336;117184
+00039_002;sounds;archive;14336;117184
 00039_002_000;sounds;pbd;64;114816
 00039_002_001;sounds;phd;114880;2304
-00039_003;;archive;131520;5299072
+00039_003;character_select;archive;131520;5299072
 00039_003_000;menu_guide_head;ags;1088;7040
 00039_003_001;menu_guide_head;rhg;8128;64
 00039_003_002;main;ags;8192;1024
@@ -7678,7 +7678,7 @@ id;name;type;offset;size
 00039_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00039_003_253;random_portrait;rhg;5247552;49152
 00039_003_254;random_icon;rhg;5296704;2368
-00039_004;;archive;5430592;113536
+00039_004;player_slots;archive;5430592;113536
 00039_004_000;menu_guide_head;ags;64;6016
 00039_004_001;menu_guide_head;rhg;6080;64
 00039_004_002;a_b_question;ags;6144;5888
@@ -7731,7 +7731,7 @@ id;name;type;offset;size
 00039_044;main;rhg;6977536;11712
 00039_045;chr_sel_robby_map_sel;ags;6989248;1728
 00039_046;chr_sel_robby_map_sel;rhg;6990976;35584
-00039_047;;archive;7026560;178560
+00039_047;button_guide;archive;7026560;178560
 00039_047_000;open_normal_close;ags;128;1600
 00039_047_001;open_normal_close;rhg;1728;64
 00039_047_002;text_color;ags;1792;11264
@@ -7752,7 +7752,7 @@ id;name;type;offset;size
 00039_049;ok_window;rhg;7220416;48512
 00039_050;bg;ags;7268928;640
 00039_051;bg;rhg;7269568;66816
-00039_052;;archive;7336384;1123456
+00039_052;ability_points;archive;7336384;1123456
 00039_052_000;icon_chara_name_customize_name;ags;320;10624
 00039_052_001;icon_chara_name_customize_name;rhg;10944;9472
 00039_052_002;thumb_s_question_notuse;ags;20416;45312
@@ -7830,12 +7830,12 @@ id;name;type;offset;size
 00039_052_074;text;tbl;1094144;29312
 00040;survival_jp;empty;38350848;0
 00041;survival_en;archive;38350848;2517632
-00041_000;;archive;128;117184
+00041_000;sounds;archive;128;117184
 00041_000_000;sounds;pbd;64;114816
 00041_000_001;sounds;phd;114880;2304
 00041_001;course_layout;dat;117312;1472
 00041_002;opponents;dat;118784;4416
-00041_003;;archive;123200;5299072
+00041_003;character_select;archive;123200;5299072
 00041_003_000;menu_guide_head;ags;1088;7040
 00041_003_001;menu_guide_head;rhg;8128;64
 00041_003_002;main;ags;8192;1024
@@ -8091,7 +8091,7 @@ id;name;type;offset;size
 00041_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00041_003_253;random_portrait;rhg;5247552;49152
 00041_003_254;random_icon;rhg;5296704;2368
-00041_004;;archive;5422272;113536
+00041_004;player_slots;archive;5422272;113536
 00041_004_000;menu_guide_head;ags;64;6016
 00041_004_001;menu_guide_head;rhg;6080;64
 00041_004_002;a_b_question;ags;6144;5888
@@ -8122,7 +8122,7 @@ id;name;type;offset;size
 00041_022;main;rhg;6578176;11712
 00041_023;chr_sel_robby_map_sel;ags;6589888;1728
 00041_024;chr_sel_robby_map_sel;rhg;6591616;30464
-00041_025;;archive;6622080;119744
+00041_025;button_guide;archive;6622080;119744
 00041_025_000;open_normal_close;ags;128;1600
 00041_025_001;open_normal_close;rhg;1728;64
 00041_025_002;text_color;ags;1792;11264
@@ -8141,7 +8141,7 @@ id;name;type;offset;size
 00041_025_015;;empty;119744;0
 00041_026;ok_window;ags;6741824;15296
 00041_027;ok_window;rhg;6757120;48512
-00041_028;;archive;6805632;1110336
+00041_028;ability_points;archive;6805632;1110336
 00041_028_000;icon_chara_name_customize_name;ags;320;10624
 00041_028_001;icon_chara_name_customize_name;rhg;10944;9472
 00041_028_002;thumb_s_question_notuse;ags;20416;45312
@@ -8218,12 +8218,12 @@ id;name;type;offset;size
 00041_028_073;open_normal;rhg;1083648;2112
 00041_028_074;text;tbl;1085760;24576
 00042;survival_es;archive;40869888;2539126
-00042_000;;archive;128;117184
+00042_000;sounds;archive;128;117184
 00042_000_000;sounds;pbd;64;114816
 00042_000_001;sounds;phd;114880;2304
 00042_001;course_layout;dat;117312;1472
 00042_002;opponents;dat;118784;4416
-00042_003;;archive;123200;5299072
+00042_003;character_select;archive;123200;5299072
 00042_003_000;menu_guide_head;ags;1088;7040
 00042_003_001;menu_guide_head;rhg;8128;64
 00042_003_002;main;ags;8192;1024
@@ -8479,7 +8479,7 @@ id;name;type;offset;size
 00042_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00042_003_253;random_portrait;rhg;5247552;49152
 00042_003_254;random_icon;rhg;5296704;2368
-00042_004;;archive;5422272;113536
+00042_004;player_slots;archive;5422272;113536
 00042_004_000;menu_guide_head;ags;64;6016
 00042_004_001;menu_guide_head;rhg;6080;64
 00042_004_002;a_b_question;ags;6144;5888
@@ -8510,7 +8510,7 @@ id;name;type;offset;size
 00042_022;main;rhg;6578176;11712
 00042_023;chr_sel_robby_map_sel;ags;6589888;1728
 00042_024;chr_sel_robby_map_sel;rhg;6591616;35584
-00042_025;;archive;6627200;178560
+00042_025;button_guide;archive;6627200;178560
 00042_025_000;open_normal_close;ags;128;1600
 00042_025_001;open_normal_close;rhg;1728;64
 00042_025_002;text_color;ags;1792;11264
@@ -8529,7 +8529,7 @@ id;name;type;offset;size
 00042_025_015;text_it;rhg;167744;10816
 00042_026;ok_window;ags;6805760;15296
 00042_027;ok_window;rhg;6821056;48512
-00042_028;;archive;6869568;1115072
+00042_028;ability_points;archive;6869568;1115072
 00042_028_000;icon_chara_name_customize_name;ags;320;10624
 00042_028_001;icon_chara_name_customize_name;rhg;10944;9472
 00042_028_002;thumb_s_question_notuse;ags;20416;45312
@@ -8606,12 +8606,12 @@ id;name;type;offset;size
 00042_028_073;open_normal;rhg;1083648;2880
 00042_028_074;text;tbl;1086528;28544
 00043;survival_fr;archive;43409408;2539613
-00043_000;;archive;128;117184
+00043_000;sounds;archive;128;117184
 00043_000_000;sounds;pbd;64;114816
 00043_000_001;sounds;phd;114880;2304
 00043_001;course_layout;dat;117312;1472
 00043_002;opponents;dat;118784;4416
-00043_003;;archive;123200;5299072
+00043_003;character_select;archive;123200;5299072
 00043_003_000;menu_guide_head;ags;1088;7040
 00043_003_001;menu_guide_head;rhg;8128;64
 00043_003_002;main;ags;8192;1024
@@ -8867,7 +8867,7 @@ id;name;type;offset;size
 00043_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00043_003_253;random_portrait;rhg;5247552;49152
 00043_003_254;random_icon;rhg;5296704;2368
-00043_004;;archive;5422272;113536
+00043_004;player_slots;archive;5422272;113536
 00043_004_000;menu_guide_head;ags;64;6016
 00043_004_001;menu_guide_head;rhg;6080;64
 00043_004_002;a_b_question;ags;6144;5888
@@ -8898,7 +8898,7 @@ id;name;type;offset;size
 00043_022;main;rhg;6578176;11712
 00043_023;chr_sel_robby_map_sel;ags;6589888;1728
 00043_024;chr_sel_robby_map_sel;rhg;6591616;40832
-00043_025;;archive;6632448;178560
+00043_025;button_guide;archive;6632448;178560
 00043_025_000;open_normal_close;ags;128;1600
 00043_025_001;open_normal_close;rhg;1728;64
 00043_025_002;text_color;ags;1792;11264
@@ -8917,7 +8917,7 @@ id;name;type;offset;size
 00043_025_015;text_it;rhg;167744;10816
 00043_026;ok_window;ags;6811008;15296
 00043_027;ok_window;rhg;6826304;48512
-00043_028;;archive;6874816;1122816
+00043_028;ability_points;archive;6874816;1122816
 00043_028_000;icon_chara_name_customize_name;ags;320;10624
 00043_028_001;icon_chara_name_customize_name;rhg;10944;9472
 00043_028_002;thumb_s_question_notuse;ags;20416;45312
@@ -8994,12 +8994,12 @@ id;name;type;offset;size
 00043_028_073;open_normal;rhg;1092800;2112
 00043_028_074;text;tbl;1094912;27904
 00044;survival_de;archive;45950976;2534447
-00044_000;;archive;128;117184
+00044_000;sounds;archive;128;117184
 00044_000_000;sounds;pbd;64;114816
 00044_000_001;sounds;phd;114880;2304
 00044_001;course_layout;dat;117312;1472
 00044_002;opponents;dat;118784;4416
-00044_003;;archive;123200;5299072
+00044_003;character_select;archive;123200;5299072
 00044_003_000;menu_guide_head;ags;1088;7040
 00044_003_001;menu_guide_head;rhg;8128;64
 00044_003_002;main;ags;8192;1024
@@ -9255,7 +9255,7 @@ id;name;type;offset;size
 00044_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00044_003_253;random_portrait;rhg;5247552;49152
 00044_003_254;random_icon;rhg;5296704;2368
-00044_004;;archive;5422272;113536
+00044_004;player_slots;archive;5422272;113536
 00044_004_000;menu_guide_head;ags;64;6016
 00044_004_001;menu_guide_head;rhg;6080;64
 00044_004_002;a_b_question;ags;6144;5888
@@ -9286,7 +9286,7 @@ id;name;type;offset;size
 00044_022;main;rhg;6578176;11712
 00044_023;chr_sel_robby_map_sel;ags;6589888;1728
 00044_024;chr_sel_robby_map_sel;rhg;6591616;30464
-00044_025;;archive;6622080;178560
+00044_025;button_guide;archive;6622080;178560
 00044_025_000;open_normal_close;ags;128;1600
 00044_025_001;open_normal_close;rhg;1728;64
 00044_025_002;text_color;ags;1792;11264
@@ -9305,7 +9305,7 @@ id;name;type;offset;size
 00044_025_015;text_it;rhg;167744;10816
 00044_026;ok_window;ags;6800640;15296
 00044_027;ok_window;rhg;6815936;48512
-00044_028;;archive;6864448;1114560
+00044_028;ability_points;archive;6864448;1114560
 00044_028_000;icon_chara_name_customize_name;ags;320;10624
 00044_028_001;icon_chara_name_customize_name;rhg;10944;9472
 00044_028_002;thumb_s_question_notuse;ags;20416;45312
@@ -9382,12 +9382,12 @@ id;name;type;offset;size
 00044_028_073;open_normal;rhg;1083648;2880
 00044_028_074;text;tbl;1086528;28032
 00045;survival_it;archive;48486400;2539044
-00045_000;;archive;128;117184
+00045_000;sounds;archive;128;117184
 00045_000_000;sounds;pbd;64;114816
 00045_000_001;sounds;phd;114880;2304
 00045_001;course_layout;dat;117312;1472
 00045_002;opponents;dat;118784;4416
-00045_003;;archive;123200;5299072
+00045_003;character_select;archive;123200;5299072
 00045_003_000;menu_guide_head;ags;1088;7040
 00045_003_001;menu_guide_head;rhg;8128;64
 00045_003_002;main;ags;8192;1024
@@ -9643,7 +9643,7 @@ id;name;type;offset;size
 00045_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00045_003_253;random_portrait;rhg;5247552;49152
 00045_003_254;random_icon;rhg;5296704;2368
-00045_004;;archive;5422272;113536
+00045_004;player_slots;archive;5422272;113536
 00045_004_000;menu_guide_head;ags;64;6016
 00045_004_001;menu_guide_head;rhg;6080;64
 00045_004_002;a_b_question;ags;6144;5888
@@ -9674,7 +9674,7 @@ id;name;type;offset;size
 00045_022;main;rhg;6578176;11712
 00045_023;chr_sel_robby_map_sel;ags;6589888;1728
 00045_024;chr_sel_robby_map_sel;rhg;6591616;35584
-00045_025;;archive;6627200;178560
+00045_025;button_guide;archive;6627200;178560
 00045_025_000;open_normal_close;ags;128;1600
 00045_025_001;open_normal_close;rhg;1728;64
 00045_025_002;text_color;ags;1792;11264
@@ -9693,7 +9693,7 @@ id;name;type;offset;size
 00045_025_015;text_it;rhg;167744;10816
 00045_026;ok_window;ags;6805760;15296
 00045_027;ok_window;rhg;6821056;48512
-00045_028;;archive;6869568;1123456
+00045_028;ability_points;archive;6869568;1123456
 00045_028_000;icon_chara_name_customize_name;ags;320;10624
 00045_028_001;icon_chara_name_customize_name;rhg;10944;9472
 00045_028_002;thumb_s_question_notuse;ags;20416;45312
@@ -9790,7 +9790,7 @@ id;name;type;offset;size
 00046_017;main_fr;rhg;354432;11712
 00046_018;main_de;rhg;366144;11712
 00046_019;main_it;rhg;377856;11712
-00046_020;;archive;389568;178560
+00046_020;button_guide;archive;389568;178560
 00046_020_000;open_normal_close;ags;128;1600
 00046_020_001;open_normal_close;rhg;1728;64
 00046_020_002;text_color;ags;1792;11264
@@ -9826,12 +9826,12 @@ id;name;type;offset;size
 00047;training_module;elf;51228672;68540
 00048;training_jp;empty;51298304;0
 00049;training_en;archive;51298304;3192815
-00049_000;;archive;448;117184
+00049_000;sounds;archive;448;117184
 00049_000_000;sounds;pbd;64;114816
 00049_000_001;sounds;phd;114880;2304
 00049_001;head_guide;ags;117632;4032
 00049_002;head_guide;rhg;121664;5376
-00049_003;;archive;127040;5299072
+00049_003;character_select;archive;127040;5299072
 00049_003_000;menu_guide_head;ags;1088;7040
 00049_003_001;menu_guide_head;rhg;8128;64
 00049_003_002;main;ags;8192;1024
@@ -10087,7 +10087,7 @@ id;name;type;offset;size
 00049_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00049_003_253;random_portrait;rhg;5247552;49152
 00049_003_254;random_icon;rhg;5296704;2368
-00049_004;;archive;5426112;113536
+00049_004;player_slots;archive;5426112;113536
 00049_004_000;menu_guide_head;ags;64;6016
 00049_004_001;menu_guide_head;rhg;6080;64
 00049_004_002;a_b_question;ags;6144;5888
@@ -10098,7 +10098,7 @@ id;name;type;offset;size
 00049_004_007;on_off;rhg;101824;3328
 00049_004_008;com;ags;105152;3008
 00049_004_009;com_jp;rhg;108160;5376
-00049_005;;archive;5539648;844544
+00049_005;stage_select;archive;5539648;844544
 00049_005_000;change_return_stage_thumb_l;ags;128;9664
 00049_005_001;change_return_stage_thumb_l;rhg;9792;520832
 00049_005_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -10119,7 +10119,7 @@ id;name;type;offset;size
 00049_005_017;icon_senzu;rhg;821824;12352
 00049_005_018;senzu;ags;834176;5952
 00049_005_019;senzu_jp;rhg;840128;4416
-00049_006;;archive;6384192;1110336
+00049_006;ability_points;archive;6384192;1110336
 00049_006_000;icon_chara_name_customize_name;ags;320;10624
 00049_006_001;icon_chara_name_customize_name;rhg;10944;9472
 00049_006_002;thumb_s_question_notuse;ags;20416;45312
@@ -10285,7 +10285,7 @@ id;name;type;offset;size
 00049_094;main;rhg;9092224;11712
 00049_095;chr_sel_robby_map_sel;ags;9103936;1728
 00049_096;chr_sel_robby_map_sel;rhg;9105664;30464
-00049_097;;archive;9136128;119744
+00049_097;button_guide;archive;9136128;119744
 00049_097_000;open_normal_close;ags;128;1600
 00049_097_001;open_normal_close;rhg;1728;64
 00049_097_002;text_color;ags;1792;11264
@@ -10304,12 +10304,12 @@ id;name;type;offset;size
 00049_097_015;;empty;119744;0
 00049_098;text;tbl;9255872;248512
 00050;training_es;archive;54491136;3206269
-00050_000;;archive;448;117184
+00050_000;sounds;archive;448;117184
 00050_000_000;sounds;pbd;64;114816
 00050_000_001;sounds;phd;114880;2304
 00050_001;head_guide;ags;117632;4032
 00050_002;head_guide;rhg;121664;5376
-00050_003;;archive;127040;5299072
+00050_003;character_select;archive;127040;5299072
 00050_003_000;menu_guide_head;ags;1088;7040
 00050_003_001;menu_guide_head;rhg;8128;64
 00050_003_002;main;ags;8192;1024
@@ -10565,7 +10565,7 @@ id;name;type;offset;size
 00050_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00050_003_253;random_portrait;rhg;5247552;49152
 00050_003_254;random_icon;rhg;5296704;2368
-00050_004;;archive;5426112;113536
+00050_004;player_slots;archive;5426112;113536
 00050_004_000;menu_guide_head;ags;64;6016
 00050_004_001;menu_guide_head;rhg;6080;64
 00050_004_002;a_b_question;ags;6144;5888
@@ -10576,7 +10576,7 @@ id;name;type;offset;size
 00050_004_007;on_off;rhg;101824;3328
 00050_004_008;com;ags;105152;3008
 00050_004_009;com_jp;rhg;108160;5376
-00050_005;;archive;5539648;844544
+00050_005;stage_select;archive;5539648;844544
 00050_005_000;change_return_stage_thumb_l;ags;128;9664
 00050_005_001;change_return_stage_thumb_l;rhg;9792;520832
 00050_005_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -10597,7 +10597,7 @@ id;name;type;offset;size
 00050_005_017;icon_senzu;rhg;821824;12352
 00050_005_018;senzu;ags;834176;5952
 00050_005_019;senzu_jp;rhg;840128;4416
-00050_006;;archive;6384192;1115072
+00050_006;ability_points;archive;6384192;1115072
 00050_006_000;icon_chara_name_customize_name;ags;320;10624
 00050_006_001;icon_chara_name_customize_name;rhg;10944;9472
 00050_006_002;thumb_s_question_notuse;ags;20416;45312
@@ -10763,7 +10763,7 @@ id;name;type;offset;size
 00050_094;main;rhg;9099968;11712
 00050_095;chr_sel_robby_map_sel;ags;9111680;1728
 00050_096;chr_sel_robby_map_sel;rhg;9113408;35584
-00050_097;;archive;9148992;119744
+00050_097;button_guide;archive;9148992;119744
 00050_097_000;open_normal_close;ags;128;1600
 00050_097_001;open_normal_close;rhg;1728;64
 00050_097_002;text_color;ags;1792;11264
@@ -10782,12 +10782,12 @@ id;name;type;offset;size
 00050_097_015;;empty;119744;0
 00050_098;text;tbl;9268736;248512
 00051;training_fr;archive;57698304;3203439
-00051_000;;archive;448;117184
+00051_000;sounds;archive;448;117184
 00051_000_000;sounds;pbd;64;114816
 00051_000_001;sounds;phd;114880;2304
 00051_001;head_guide;ags;117632;4032
 00051_002;head_guide;rhg;121664;5376
-00051_003;;archive;127040;5299072
+00051_003;character_select;archive;127040;5299072
 00051_003_000;menu_guide_head;ags;1088;7040
 00051_003_001;menu_guide_head;rhg;8128;64
 00051_003_002;main;ags;8192;1024
@@ -11043,7 +11043,7 @@ id;name;type;offset;size
 00051_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00051_003_253;random_portrait;rhg;5247552;49152
 00051_003_254;random_icon;rhg;5296704;2368
-00051_004;;archive;5426112;113536
+00051_004;player_slots;archive;5426112;113536
 00051_004_000;menu_guide_head;ags;64;6016
 00051_004_001;menu_guide_head;rhg;6080;64
 00051_004_002;a_b_question;ags;6144;5888
@@ -11054,7 +11054,7 @@ id;name;type;offset;size
 00051_004_007;on_off;rhg;101824;3328
 00051_004_008;com;ags;105152;3008
 00051_004_009;com_jp;rhg;108160;5376
-00051_005;;archive;5539648;844544
+00051_005;stage_select;archive;5539648;844544
 00051_005_000;change_return_stage_thumb_l;ags;128;9664
 00051_005_001;change_return_stage_thumb_l;rhg;9792;520832
 00051_005_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -11075,7 +11075,7 @@ id;name;type;offset;size
 00051_005_017;icon_senzu;rhg;821824;12352
 00051_005_018;senzu;ags;834176;5952
 00051_005_019;senzu_jp;rhg;840128;4416
-00051_006;;archive;6384192;1122816
+00051_006;ability_points;archive;6384192;1122816
 00051_006_000;icon_chara_name_customize_name;ags;320;10624
 00051_006_001;icon_chara_name_customize_name;rhg;10944;9472
 00051_006_002;thumb_s_question_notuse;ags;20416;45312
@@ -11241,7 +11241,7 @@ id;name;type;offset;size
 00051_094;main;rhg;9107712;11712
 00051_095;chr_sel_robby_map_sel;ags;9119424;1728
 00051_096;chr_sel_robby_map_sel;rhg;9121152;40832
-00051_097;;archive;9161984;119744
+00051_097;button_guide;archive;9161984;119744
 00051_097_000;open_normal_close;ags;128;1600
 00051_097_001;open_normal_close;rhg;1728;64
 00051_097_002;text_color;ags;1792;11264
@@ -11260,12 +11260,12 @@ id;name;type;offset;size
 00051_097_015;;empty;119744;0
 00051_098;text;tbl;9281728;248512
 00052;training_de;archive;60903424;3212073
-00052_000;;archive;448;117184
+00052_000;sounds;archive;448;117184
 00052_000_000;sounds;pbd;64;114816
 00052_000_001;sounds;phd;114880;2304
 00052_001;head_guide;ags;117632;4032
 00052_002;head_guide;rhg;121664;5376
-00052_003;;archive;127040;5299072
+00052_003;character_select;archive;127040;5299072
 00052_003_000;menu_guide_head;ags;1088;7040
 00052_003_001;menu_guide_head;rhg;8128;64
 00052_003_002;main;ags;8192;1024
@@ -11521,7 +11521,7 @@ id;name;type;offset;size
 00052_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00052_003_253;random_portrait;rhg;5247552;49152
 00052_003_254;random_icon;rhg;5296704;2368
-00052_004;;archive;5426112;113536
+00052_004;player_slots;archive;5426112;113536
 00052_004_000;menu_guide_head;ags;64;6016
 00052_004_001;menu_guide_head;rhg;6080;64
 00052_004_002;a_b_question;ags;6144;5888
@@ -11532,7 +11532,7 @@ id;name;type;offset;size
 00052_004_007;on_off;rhg;101824;3328
 00052_004_008;com;ags;105152;3008
 00052_004_009;com_jp;rhg;108160;5376
-00052_005;;archive;5539648;844544
+00052_005;stage_select;archive;5539648;844544
 00052_005_000;change_return_stage_thumb_l;ags;128;9664
 00052_005_001;change_return_stage_thumb_l;rhg;9792;520832
 00052_005_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -11553,7 +11553,7 @@ id;name;type;offset;size
 00052_005_017;icon_senzu;rhg;821824;12352
 00052_005_018;senzu;ags;834176;5952
 00052_005_019;senzu_jp;rhg;840128;4416
-00052_006;;archive;6384192;1114560
+00052_006;ability_points;archive;6384192;1114560
 00052_006_000;icon_chara_name_customize_name;ags;320;10624
 00052_006_001;icon_chara_name_customize_name;rhg;10944;9472
 00052_006_002;thumb_s_question_notuse;ags;20416;45312
@@ -11719,7 +11719,7 @@ id;name;type;offset;size
 00052_094;main;rhg;9099456;11712
 00052_095;chr_sel_robby_map_sel;ags;9111168;1728
 00052_096;chr_sel_robby_map_sel;rhg;9112896;30464
-00052_097;;archive;9143360;178560
+00052_097;button_guide;archive;9143360;178560
 00052_097_000;open_normal_close;ags;128;1600
 00052_097_001;open_normal_close;rhg;1728;64
 00052_097_002;text_color;ags;1792;11264
@@ -11738,12 +11738,12 @@ id;name;type;offset;size
 00052_097_015;text_it;rhg;167744;10816
 00052_098;text;tbl;9321920;248512
 00053;training_it;archive;64116736;3220059
-00053_000;;archive;448;117184
+00053_000;sounds;archive;448;117184
 00053_000_000;sounds;pbd;64;114816
 00053_000_001;sounds;phd;114880;2304
 00053_001;head_guide;ags;117632;4032
 00053_002;head_guide;rhg;121664;5376
-00053_003;;archive;127040;5299072
+00053_003;character_select;archive;127040;5299072
 00053_003_000;menu_guide_head;ags;1088;7040
 00053_003_001;menu_guide_head;rhg;8128;64
 00053_003_002;main;ags;8192;1024
@@ -11999,7 +11999,7 @@ id;name;type;offset;size
 00053_003_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00053_003_253;random_portrait;rhg;5247552;49152
 00053_003_254;random_icon;rhg;5296704;2368
-00053_004;;archive;5426112;113536
+00053_004;player_slots;archive;5426112;113536
 00053_004_000;menu_guide_head;ags;64;6016
 00053_004_001;menu_guide_head;rhg;6080;64
 00053_004_002;a_b_question;ags;6144;5888
@@ -12010,7 +12010,7 @@ id;name;type;offset;size
 00053_004_007;on_off;rhg;101824;3328
 00053_004_008;com;ags;105152;3008
 00053_004_009;com_jp;rhg;108160;5376
-00053_005;;archive;5539648;844544
+00053_005;stage_select;archive;5539648;844544
 00053_005_000;change_return_stage_thumb_l;ags;128;9664
 00053_005_001;change_return_stage_thumb_l;rhg;9792;520832
 00053_005_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -12031,7 +12031,7 @@ id;name;type;offset;size
 00053_005_017;icon_senzu;rhg;821824;12352
 00053_005_018;senzu;ags;834176;5952
 00053_005_019;senzu_jp;rhg;840128;4416
-00053_006;;archive;6384192;1123456
+00053_006;ability_points;archive;6384192;1123456
 00053_006_000;icon_chara_name_customize_name;ags;320;10624
 00053_006_001;icon_chara_name_customize_name;rhg;10944;9472
 00053_006_002;thumb_s_question_notuse;ags;20416;45312
@@ -12197,7 +12197,7 @@ id;name;type;offset;size
 00053_094;main;rhg;9111360;11712
 00053_095;chr_sel_robby_map_sel;ags;9123072;1728
 00053_096;chr_sel_robby_map_sel;rhg;9124800;35584
-00053_097;;archive;9160384;178560
+00053_097;button_guide;archive;9160384;178560
 00053_097_000;open_normal_close;ags;128;1600
 00053_097_001;open_normal_close;rhg;1728;64
 00053_097_002;text_color;ags;1792;11264
@@ -12218,7 +12218,7 @@ id;name;type;offset;size
 00054;training_script;bbq;67338240;237
 00055;multiplayer_module;elf;67340288;246968
 00056;multiplayer;archive;67588096;391221
-00056_000;;archive;448;117184
+00056_000;sounds;archive;448;117184
 00056_000_000;sounds;pbd;64;114816
 00056_000_001;sounds;phd;114880;2304
 00056_001;head_guide;ags;117632;640
@@ -12292,7 +12292,7 @@ id;name;type;offset;size
 00056_069;airship_sozai_airship;rhg;1226368;158080
 00056_070;hanabi_sozai_hanabi;ags;1384448;3904
 00056_071;hanabi_sozai_hanabi;rhg;1388352;66816
-00056_072;;archive;1455168;178560
+00056_072;button_guide;archive;1455168;178560
 00056_072_000;open_normal_close;ags;128;1600
 00056_072_001;open_normal_close;rhg;1728;64
 00056_072_002;text_color;ags;1792;11264
@@ -12334,12 +12334,12 @@ id;name;type;offset;size
 00056_095;main_it;rhg;1840640;11712
 00057;free_battle_multiplayer_jp;empty;67981312;0
 00058;free_battle_multiplayer_en;archive;67981312;2761701
-00058_000;;archive;128;117184
+00058_000;sounds;archive;128;117184
 00058_000_000;sounds;pbd;64;114816
 00058_000_001;sounds;phd;114880;2304
 00058_001;head_guide;ags;117312;640
 00058_002;head_guide;rhg;117952;64
-00058_003;;archive;118016;625024
+00058_003;loading_scene;archive;118016;625024
 00058_003_000;head_guide;ags;64;4032
 00058_003_001;head_guide;rhg;4096;5376
 00058_003_002;open_normal;ags;9472;832
@@ -12354,7 +12354,7 @@ id;name;type;offset;size
 00058_007;chr_sel_robby_map_sel;rhg;782784;30464
 00058_008;main;ags;813248;640
 00058_009;main;rhg;813888;11712
-00058_010;;archive;825600;119744
+00058_010;button_guide;archive;825600;119744
 00058_010_000;open_normal_close;ags;128;1600
 00058_010_001;open_normal_close;rhg;1728;64
 00058_010_002;text_color;ags;1792;11264
@@ -12371,7 +12371,7 @@ id;name;type;offset;size
 00058_010_013;text_fr;rhg;108416;11328
 00058_010_014;;empty;119744;0
 00058_010_015;;empty;119744;0
-00058_011;;archive;945344;5299072
+00058_011;character_select;archive;945344;5299072
 00058_011_000;menu_guide_head;ags;1088;7040
 00058_011_001;menu_guide_head;rhg;8128;64
 00058_011_002;main;ags;8192;1024
@@ -12627,7 +12627,7 @@ id;name;type;offset;size
 00058_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00058_011_253;random_portrait;rhg;5247552;49152
 00058_011_254;random_icon;rhg;5296704;2368
-00058_012;;archive;6244416;844544
+00058_012;stage_select;archive;6244416;844544
 00058_012_000;change_return_stage_thumb_l;ags;128;9664
 00058_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00058_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -12648,7 +12648,7 @@ id;name;type;offset;size
 00058_012_017;icon_senzu;rhg;821824;12352
 00058_012_018;senzu;ags;834176;5952
 00058_012_019;senzu_jp;rhg;840128;4416
-00058_013;;archive;7088960;113536
+00058_013;player_slots;archive;7088960;113536
 00058_013_000;menu_guide_head;ags;64;6016
 00058_013_001;menu_guide_head;rhg;6080;64
 00058_013_002;a_b_question;ags;6144;5888
@@ -12659,7 +12659,7 @@ id;name;type;offset;size
 00058_013_007;on_off;rhg;101824;3328
 00058_013_008;com;ags;105152;3008
 00058_013_009;com_jp;rhg;108160;5376
-00058_014;;archive;7202496;1110336
+00058_014;ability_points;archive;7202496;1110336
 00058_014_000;icon_chara_name_customize_name;ags;320;10624
 00058_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00058_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -12736,12 +12736,12 @@ id;name;type;offset;size
 00058_014_073;open_normal;rhg;1083648;2112
 00058_014_074;text;tbl;1085760;24576
 00059;free_battle_multiplayer_es;archive;70744064;2770934
-00059_000;;archive;128;117184
+00059_000;sounds;archive;128;117184
 00059_000_000;sounds;pbd;64;114816
 00059_000_001;sounds;phd;114880;2304
 00059_001;head_guide;ags;117312;640
 00059_002;head_guide;rhg;117952;64
-00059_003;;archive;118016;625024
+00059_003;loading_scene;archive;118016;625024
 00059_003_000;head_guide;ags;64;4032
 00059_003_001;head_guide;rhg;4096;5376
 00059_003_002;open_normal;ags;9472;832
@@ -12756,7 +12756,7 @@ id;name;type;offset;size
 00059_007;chr_sel_robby_map_sel;rhg;782784;35584
 00059_008;main;ags;818368;640
 00059_009;main;rhg;819008;11712
-00059_010;;archive;830720;119744
+00059_010;button_guide;archive;830720;119744
 00059_010_000;open_normal_close;ags;128;1600
 00059_010_001;open_normal_close;rhg;1728;64
 00059_010_002;text_color;ags;1792;11264
@@ -12773,7 +12773,7 @@ id;name;type;offset;size
 00059_010_013;text_fr;rhg;108416;11328
 00059_010_014;;empty;119744;0
 00059_010_015;;empty;119744;0
-00059_011;;archive;950464;5299072
+00059_011;character_select;archive;950464;5299072
 00059_011_000;menu_guide_head;ags;1088;7040
 00059_011_001;menu_guide_head;rhg;8128;64
 00059_011_002;main;ags;8192;1024
@@ -13029,7 +13029,7 @@ id;name;type;offset;size
 00059_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00059_011_253;random_portrait;rhg;5247552;49152
 00059_011_254;random_icon;rhg;5296704;2368
-00059_012;;archive;6249536;844544
+00059_012;stage_select;archive;6249536;844544
 00059_012_000;change_return_stage_thumb_l;ags;128;9664
 00059_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00059_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -13050,7 +13050,7 @@ id;name;type;offset;size
 00059_012_017;icon_senzu;rhg;821824;12352
 00059_012_018;senzu;ags;834176;5952
 00059_012_019;senzu_jp;rhg;840128;4416
-00059_013;;archive;7094080;113536
+00059_013;player_slots;archive;7094080;113536
 00059_013_000;menu_guide_head;ags;64;6016
 00059_013_001;menu_guide_head;rhg;6080;64
 00059_013_002;a_b_question;ags;6144;5888
@@ -13061,7 +13061,7 @@ id;name;type;offset;size
 00059_013_007;on_off;rhg;101824;3328
 00059_013_008;com;ags;105152;3008
 00059_013_009;com_jp;rhg;108160;5376
-00059_014;;archive;7207616;1115072
+00059_014;ability_points;archive;7207616;1115072
 00059_014_000;icon_chara_name_customize_name;ags;320;10624
 00059_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00059_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -13138,12 +13138,12 @@ id;name;type;offset;size
 00059_014_073;open_normal;rhg;1083648;2880
 00059_014_074;text;tbl;1086528;28544
 00060;free_battle_multiplayer_fr;archive;73515008;2770634
-00060_000;;archive;128;117184
+00060_000;sounds;archive;128;117184
 00060_000_000;sounds;pbd;64;114816
 00060_000_001;sounds;phd;114880;2304
 00060_001;head_guide;ags;117312;640
 00060_002;head_guide;rhg;117952;64
-00060_003;;archive;118016;625024
+00060_003;loading_scene;archive;118016;625024
 00060_003_000;head_guide;ags;64;4032
 00060_003_001;head_guide;rhg;4096;5376
 00060_003_002;open_normal;ags;9472;832
@@ -13158,7 +13158,7 @@ id;name;type;offset;size
 00060_007;chr_sel_robby_map_sel;rhg;782784;40832
 00060_008;main;ags;823616;640
 00060_009;main;rhg;824256;11712
-00060_010;;archive;835968;119744
+00060_010;button_guide;archive;835968;119744
 00060_010_000;open_normal_close;ags;128;1600
 00060_010_001;open_normal_close;rhg;1728;64
 00060_010_002;text_color;ags;1792;11264
@@ -13175,7 +13175,7 @@ id;name;type;offset;size
 00060_010_013;text_fr;rhg;108416;11328
 00060_010_014;;empty;119744;0
 00060_010_015;;empty;119744;0
-00060_011;;archive;955712;5299072
+00060_011;character_select;archive;955712;5299072
 00060_011_000;menu_guide_head;ags;1088;7040
 00060_011_001;menu_guide_head;rhg;8128;64
 00060_011_002;main;ags;8192;1024
@@ -13431,7 +13431,7 @@ id;name;type;offset;size
 00060_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00060_011_253;random_portrait;rhg;5247552;49152
 00060_011_254;random_icon;rhg;5296704;2368
-00060_012;;archive;6254784;844544
+00060_012;stage_select;archive;6254784;844544
 00060_012_000;change_return_stage_thumb_l;ags;128;9664
 00060_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00060_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -13452,7 +13452,7 @@ id;name;type;offset;size
 00060_012_017;icon_senzu;rhg;821824;12352
 00060_012_018;senzu;ags;834176;5952
 00060_012_019;senzu_jp;rhg;840128;4416
-00060_013;;archive;7099328;113536
+00060_013;player_slots;archive;7099328;113536
 00060_013_000;menu_guide_head;ags;64;6016
 00060_013_001;menu_guide_head;rhg;6080;64
 00060_013_002;a_b_question;ags;6144;5888
@@ -13463,7 +13463,7 @@ id;name;type;offset;size
 00060_013_007;on_off;rhg;101824;3328
 00060_013_008;com;ags;105152;3008
 00060_013_009;com_jp;rhg;108160;5376
-00060_014;;archive;7212864;1122816
+00060_014;ability_points;archive;7212864;1122816
 00060_014_000;icon_chara_name_customize_name;ags;320;10624
 00060_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00060_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -13540,12 +13540,12 @@ id;name;type;offset;size
 00060_014_073;open_normal;rhg;1092800;2112
 00060_014_074;text;tbl;1094912;27904
 00061;free_battle_multiplayer_de;archive;76285952;2776278
-00061_000;;archive;128;117184
+00061_000;sounds;archive;128;117184
 00061_000_000;sounds;pbd;64;114816
 00061_000_001;sounds;phd;114880;2304
 00061_001;head_guide;ags;117312;640
 00061_002;head_guide;rhg;117952;64
-00061_003;;archive;118016;625024
+00061_003;loading_scene;archive;118016;625024
 00061_003_000;head_guide;ags;64;4032
 00061_003_001;head_guide;rhg;4096;5376
 00061_003_002;open_normal;ags;9472;832
@@ -13560,7 +13560,7 @@ id;name;type;offset;size
 00061_007;chr_sel_robby_map_sel;rhg;782784;30464
 00061_008;main;ags;813248;640
 00061_009;main;rhg;813888;11712
-00061_010;;archive;825600;178560
+00061_010;button_guide;archive;825600;178560
 00061_010_000;open_normal_close;ags;128;1600
 00061_010_001;open_normal_close;rhg;1728;64
 00061_010_002;text_color;ags;1792;11264
@@ -13577,7 +13577,7 @@ id;name;type;offset;size
 00061_010_013;text_fr;rhg;131904;11328
 00061_010_014;text_de;rhg;143232;24512
 00061_010_015;text_it;rhg;167744;10816
-00061_011;;archive;1004160;5299072
+00061_011;character_select;archive;1004160;5299072
 00061_011_000;menu_guide_head;ags;1088;7040
 00061_011_001;menu_guide_head;rhg;8128;64
 00061_011_002;main;ags;8192;1024
@@ -13833,7 +13833,7 @@ id;name;type;offset;size
 00061_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00061_011_253;random_portrait;rhg;5247552;49152
 00061_011_254;random_icon;rhg;5296704;2368
-00061_012;;archive;6303232;844544
+00061_012;stage_select;archive;6303232;844544
 00061_012_000;change_return_stage_thumb_l;ags;128;9664
 00061_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00061_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -13854,7 +13854,7 @@ id;name;type;offset;size
 00061_012_017;icon_senzu;rhg;821824;12352
 00061_012_018;senzu;ags;834176;5952
 00061_012_019;senzu_jp;rhg;840128;4416
-00061_013;;archive;7147776;113536
+00061_013;player_slots;archive;7147776;113536
 00061_013_000;menu_guide_head;ags;64;6016
 00061_013_001;menu_guide_head;rhg;6080;64
 00061_013_002;a_b_question;ags;6144;5888
@@ -13865,7 +13865,7 @@ id;name;type;offset;size
 00061_013_007;on_off;rhg;101824;3328
 00061_013_008;com;ags;105152;3008
 00061_013_009;com_jp;rhg;108160;5376
-00061_014;;archive;7261312;1114560
+00061_014;ability_points;archive;7261312;1114560
 00061_014_000;icon_chara_name_customize_name;ags;320;10624
 00061_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00061_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -13942,12 +13942,12 @@ id;name;type;offset;size
 00061_014_073;open_normal;rhg;1083648;2880
 00061_014_074;text;tbl;1086528;28032
 00062;free_battle_multiplayer_it;archive;79063040;2783134
-00062_000;;archive;128;117184
+00062_000;sounds;archive;128;117184
 00062_000_000;sounds;pbd;64;114816
 00062_000_001;sounds;phd;114880;2304
 00062_001;head_guide;ags;117312;640
 00062_002;head_guide;rhg;117952;64
-00062_003;;archive;118016;625024
+00062_003;loading_scene;archive;118016;625024
 00062_003_000;head_guide;ags;64;4032
 00062_003_001;head_guide;rhg;4096;5376
 00062_003_002;open_normal;ags;9472;832
@@ -13962,7 +13962,7 @@ id;name;type;offset;size
 00062_007;chr_sel_robby_map_sel;rhg;782784;35584
 00062_008;main;ags;818368;640
 00062_009;main;rhg;819008;11712
-00062_010;;archive;830720;178560
+00062_010;button_guide;archive;830720;178560
 00062_010_000;open_normal_close;ags;128;1600
 00062_010_001;open_normal_close;rhg;1728;64
 00062_010_002;text_color;ags;1792;11264
@@ -13979,7 +13979,7 @@ id;name;type;offset;size
 00062_010_013;text_fr;rhg;131904;11328
 00062_010_014;text_de;rhg;143232;24512
 00062_010_015;text_it;rhg;167744;10816
-00062_011;;archive;1009280;5299072
+00062_011;character_select;archive;1009280;5299072
 00062_011_000;menu_guide_head;ags;1088;7040
 00062_011_001;menu_guide_head;rhg;8128;64
 00062_011_002;main;ags;8192;1024
@@ -14235,7 +14235,7 @@ id;name;type;offset;size
 00062_011_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00062_011_253;random_portrait;rhg;5247552;49152
 00062_011_254;random_icon;rhg;5296704;2368
-00062_012;;archive;6308352;844544
+00062_012;stage_select;archive;6308352;844544
 00062_012_000;change_return_stage_thumb_l;ags;128;9664
 00062_012_001;change_return_stage_thumb_l;rhg;9792;520832
 00062_012_002;return_stage_select_tab_stage_thumb_s;ags;530624;31616
@@ -14256,7 +14256,7 @@ id;name;type;offset;size
 00062_012_017;icon_senzu;rhg;821824;12352
 00062_012_018;senzu;ags;834176;5952
 00062_012_019;senzu_jp;rhg;840128;4416
-00062_013;;archive;7152896;113536
+00062_013;player_slots;archive;7152896;113536
 00062_013_000;menu_guide_head;ags;64;6016
 00062_013_001;menu_guide_head;rhg;6080;64
 00062_013_002;a_b_question;ags;6144;5888
@@ -14267,7 +14267,7 @@ id;name;type;offset;size
 00062_013_007;on_off;rhg;101824;3328
 00062_013_008;com;ags;105152;3008
 00062_013_009;com_jp;rhg;108160;5376
-00062_014;;archive;7266432;1123456
+00062_014;ability_points;archive;7266432;1123456
 00062_014_000;icon_chara_name_customize_name;ags;320;10624
 00062_014_001;icon_chara_name_customize_name;rhg;10944;9472
 00062_014_002;thumb_s_question_notuse;ags;20416;45312
@@ -14347,10 +14347,10 @@ id;name;type;offset;size
 00064;customize_module;elf;81848320;55996
 00065;customize_jp;empty;81905664;0
 00066;customize_en;archive;81905664;2424599
-00066_000;;archive;192;117184
+00066_000;sounds;archive;192;117184
 00066_000_000;sounds;pbd;64;114816
 00066_000_001;sounds;phd;114880;2304
-00066_001;;archive;117376;328448
+00066_001;loading_scene;archive;117376;328448
 00066_001_000;head_guide;ags;64;4032
 00066_001_001;head_guide;rhg;4096;5376
 00066_001_002;open_normal;ags;9472;832
@@ -14375,7 +14375,7 @@ id;name;type;offset;size
 00066_017;num;rhg;653312;5376
 00066_018;number;ags;658688;6592
 00066_019;number;rhg;665280;2368
-00066_020;;archive;667648;33600
+00066_020;dpoint_counter;archive;667648;33600
 00066_020_000;position_b_position_a_dpoint;ags;64;5248
 00066_020_001;position_b_position_a_dpoint;rhg;5312;5376
 00066_020_002;point;ags;10688;6336
@@ -14384,7 +14384,7 @@ id;name;type;offset;size
 00066_020_005;point;rhg;24960;1344
 00066_020_006;point;ags;26304;5952
 00066_020_007;point_jp;rhg;32256;1344
-00066_021;;archive;701248;119744
+00066_021;button_guide;archive;701248;119744
 00066_021_000;open_normal_close;ags;128;1600
 00066_021_001;open_normal_close;rhg;1728;64
 00066_021_002;text_color;ags;1792;11264
@@ -14413,7 +14413,7 @@ id;name;type;offset;size
 00066_031;k_b;rhg;928576;832
 00066_032;normal;ags;929408;1216
 00066_033;normal;rhg;930624;832
-00066_034;;archive;931456;5299072
+00066_034;character_select;archive;931456;5299072
 00066_034_000;menu_guide_head;ags;1088;7040
 00066_034_001;menu_guide_head;rhg;8128;64
 00066_034_002;main;ags;8192;1024
@@ -14669,7 +14669,7 @@ id;name;type;offset;size
 00066_034_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00066_034_253;random_portrait;rhg;5247552;49152
 00066_034_254;random_icon;rhg;5296704;2368
-00066_035;;archive;6230528;1110336
+00066_035;ability_points;archive;6230528;1110336
 00066_035_000;icon_chara_name_customize_name;ags;320;10624
 00066_035_001;icon_chara_name_customize_name;rhg;10944;9472
 00066_035_002;thumb_s_question_notuse;ags;20416;45312
@@ -14745,7 +14745,7 @@ id;name;type;offset;size
 00066_035_072;open_normal;ags;1081792;1856
 00066_035_073;open_normal;rhg;1083648;2112
 00066_035_074;text;tbl;1085760;24576
-00066_036;;archive;7340864;404800
+00066_036;guide_screens;archive;7340864;404800
 00066_036_000;bg;ags;64;640
 00066_036_001;bg;rhg;704;66816
 00066_036_002;bg;ags;67520;640
@@ -14759,10 +14759,10 @@ id;name;type;offset;size
 00066_036_010;bg;ags;337344;640
 00066_036_011;bg_jp;rhg;337984;66816
 00067;customize_es;archive;84330496;2452349
-00067_000;;archive;192;117184
+00067_000;sounds;archive;192;117184
 00067_000_000;sounds;pbd;64;114816
 00067_000_001;sounds;phd;114880;2304
-00067_001;;archive;117376;328448
+00067_001;loading_scene;archive;117376;328448
 00067_001_000;head_guide;ags;64;4032
 00067_001_001;head_guide;rhg;4096;5376
 00067_001_002;open_normal;ags;9472;832
@@ -14787,7 +14787,7 @@ id;name;type;offset;size
 00067_017;num;rhg;658432;5376
 00067_018;number;ags;663808;6592
 00067_019;number;rhg;670400;2368
-00067_020;;archive;672768;33600
+00067_020;dpoint_counter;archive;672768;33600
 00067_020_000;position_b_position_a_dpoint;ags;64;5248
 00067_020_001;position_b_position_a_dpoint;rhg;5312;5376
 00067_020_002;point;ags;10688;6336
@@ -14796,7 +14796,7 @@ id;name;type;offset;size
 00067_020_005;point;rhg;24960;1344
 00067_020_006;point;ags;26304;5952
 00067_020_007;point_jp;rhg;32256;1344
-00067_021;;archive;706368;178560
+00067_021;button_guide;archive;706368;178560
 00067_021_000;open_normal_close;ags;128;1600
 00067_021_001;open_normal_close;rhg;1728;64
 00067_021_002;text_color;ags;1792;11264
@@ -14825,7 +14825,7 @@ id;name;type;offset;size
 00067_031;k_b;rhg;992512;832
 00067_032;normal;ags;993344;1216
 00067_033;normal;rhg;994560;832
-00067_034;;archive;995392;5299072
+00067_034;character_select;archive;995392;5299072
 00067_034_000;menu_guide_head;ags;1088;7040
 00067_034_001;menu_guide_head;rhg;8128;64
 00067_034_002;main;ags;8192;1024
@@ -15081,7 +15081,7 @@ id;name;type;offset;size
 00067_034_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00067_034_253;random_portrait;rhg;5247552;49152
 00067_034_254;random_icon;rhg;5296704;2368
-00067_035;;archive;6294464;1115072
+00067_035;ability_points;archive;6294464;1115072
 00067_035_000;icon_chara_name_customize_name;ags;320;10624
 00067_035_001;icon_chara_name_customize_name;rhg;10944;9472
 00067_035_002;thumb_s_question_notuse;ags;20416;45312
@@ -15157,7 +15157,7 @@ id;name;type;offset;size
 00067_035_072;open_normal;ags;1081792;1856
 00067_035_073;open_normal;rhg;1083648;2880
 00067_035_074;text;tbl;1086528;28544
-00067_036;;archive;7409536;404800
+00067_036;guide_screens;archive;7409536;404800
 00067_036_000;bg;ags;64;640
 00067_036_001;bg;rhg;704;66816
 00067_036_002;bg;ags;67520;640
@@ -15171,10 +15171,10 @@ id;name;type;offset;size
 00067_036_010;bg;ags;337344;640
 00067_036_011;bg_jp;rhg;337984;66816
 00068;customize_fr;archive;86784000;2456815
-00068_000;;archive;192;117184
+00068_000;sounds;archive;192;117184
 00068_000_000;sounds;pbd;64;114816
 00068_000_001;sounds;phd;114880;2304
-00068_001;;archive;117376;328448
+00068_001;loading_scene;archive;117376;328448
 00068_001_000;head_guide;ags;64;4032
 00068_001_001;head_guide;rhg;4096;5376
 00068_001_002;open_normal;ags;9472;832
@@ -15199,7 +15199,7 @@ id;name;type;offset;size
 00068_017;num;rhg;663680;5376
 00068_018;number;ags;669056;6592
 00068_019;number;rhg;675648;2368
-00068_020;;archive;678016;33600
+00068_020;dpoint_counter;archive;678016;33600
 00068_020_000;position_b_position_a_dpoint;ags;64;5248
 00068_020_001;position_b_position_a_dpoint;rhg;5312;5376
 00068_020_002;point;ags;10688;6336
@@ -15208,7 +15208,7 @@ id;name;type;offset;size
 00068_020_005;point;rhg;24960;1344
 00068_020_006;point;ags;26304;5952
 00068_020_007;point_jp;rhg;32256;1344
-00068_021;;archive;711616;178560
+00068_021;button_guide;archive;711616;178560
 00068_021_000;open_normal_close;ags;128;1600
 00068_021_001;open_normal_close;rhg;1728;64
 00068_021_002;text_color;ags;1792;11264
@@ -15237,7 +15237,7 @@ id;name;type;offset;size
 00068_031;k_b;rhg;997760;832
 00068_032;normal;ags;998592;1216
 00068_033;normal;rhg;999808;832
-00068_034;;archive;1000640;5299072
+00068_034;character_select;archive;1000640;5299072
 00068_034_000;menu_guide_head;ags;1088;7040
 00068_034_001;menu_guide_head;rhg;8128;64
 00068_034_002;main;ags;8192;1024
@@ -15493,7 +15493,7 @@ id;name;type;offset;size
 00068_034_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00068_034_253;random_portrait;rhg;5247552;49152
 00068_034_254;random_icon;rhg;5296704;2368
-00068_035;;archive;6299712;1122816
+00068_035;ability_points;archive;6299712;1122816
 00068_035_000;icon_chara_name_customize_name;ags;320;10624
 00068_035_001;icon_chara_name_customize_name;rhg;10944;9472
 00068_035_002;thumb_s_question_notuse;ags;20416;45312
@@ -15569,7 +15569,7 @@ id;name;type;offset;size
 00068_035_072;open_normal;ags;1090944;1856
 00068_035_073;open_normal;rhg;1092800;2112
 00068_035_074;text;tbl;1094912;27904
-00068_036;;archive;7422528;404800
+00068_036;guide_screens;archive;7422528;404800
 00068_036_000;bg;ags;64;640
 00068_036_001;bg;rhg;704;66816
 00068_036_002;bg;ags;67520;640
@@ -15583,10 +15583,10 @@ id;name;type;offset;size
 00068_036_010;bg;ags;337344;640
 00068_036_011;bg_jp;rhg;337984;66816
 00069;customize_de;archive;89241600;2446433
-00069_000;;archive;192;117184
+00069_000;sounds;archive;192;117184
 00069_000_000;sounds;pbd;64;114816
 00069_000_001;sounds;phd;114880;2304
-00069_001;;archive;117376;328448
+00069_001;loading_scene;archive;117376;328448
 00069_001_000;head_guide;ags;64;4032
 00069_001_001;head_guide;rhg;4096;5376
 00069_001_002;open_normal;ags;9472;832
@@ -15611,7 +15611,7 @@ id;name;type;offset;size
 00069_017;num;rhg;653312;5376
 00069_018;number;ags;658688;6592
 00069_019;number;rhg;665280;2368
-00069_020;;archive;667648;33600
+00069_020;dpoint_counter;archive;667648;33600
 00069_020_000;position_b_position_a_dpoint;ags;64;5248
 00069_020_001;position_b_position_a_dpoint;rhg;5312;5376
 00069_020_002;point;ags;10688;6336
@@ -15620,7 +15620,7 @@ id;name;type;offset;size
 00069_020_005;point;rhg;24960;1344
 00069_020_006;point;ags;26304;5952
 00069_020_007;point_jp;rhg;32256;1344
-00069_021;;archive;701248;178560
+00069_021;button_guide;archive;701248;178560
 00069_021_000;open_normal_close;ags;128;1600
 00069_021_001;open_normal_close;rhg;1728;64
 00069_021_002;text_color;ags;1792;11264
@@ -15649,7 +15649,7 @@ id;name;type;offset;size
 00069_031;k_b;rhg;987392;832
 00069_032;normal;ags;988224;1216
 00069_033;normal;rhg;989440;832
-00069_034;;archive;990272;5299072
+00069_034;character_select;archive;990272;5299072
 00069_034_000;menu_guide_head;ags;1088;7040
 00069_034_001;menu_guide_head;rhg;8128;64
 00069_034_002;main;ags;8192;1024
@@ -15905,7 +15905,7 @@ id;name;type;offset;size
 00069_034_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00069_034_253;random_portrait;rhg;5247552;49152
 00069_034_254;random_icon;rhg;5296704;2368
-00069_035;;archive;6289344;1114560
+00069_035;ability_points;archive;6289344;1114560
 00069_035_000;icon_chara_name_customize_name;ags;320;10624
 00069_035_001;icon_chara_name_customize_name;rhg;10944;9472
 00069_035_002;thumb_s_question_notuse;ags;20416;45312
@@ -15981,7 +15981,7 @@ id;name;type;offset;size
 00069_035_072;open_normal;ags;1081792;1856
 00069_035_073;open_normal;rhg;1083648;2880
 00069_035_074;text;tbl;1086528;28032
-00069_036;;archive;7403904;404800
+00069_036;guide_screens;archive;7403904;404800
 00069_036_000;bg;ags;64;640
 00069_036_001;bg;rhg;704;66816
 00069_036_002;bg;ags;67520;640
@@ -15995,10 +15995,10 @@ id;name;type;offset;size
 00069_036_010;bg;ags;337344;640
 00069_036_011;bg_jp;rhg;337984;66816
 00070;customize_it;archive;91688960;2452884
-00070_000;;archive;192;117184
+00070_000;sounds;archive;192;117184
 00070_000_000;sounds;pbd;64;114816
 00070_000_001;sounds;phd;114880;2304
-00070_001;;archive;117376;328448
+00070_001;loading_scene;archive;117376;328448
 00070_001_000;head_guide;ags;64;4032
 00070_001_001;head_guide;rhg;4096;5376
 00070_001_002;open_normal;ags;9472;832
@@ -16023,7 +16023,7 @@ id;name;type;offset;size
 00070_017;num;rhg;658432;5376
 00070_018;number;ags;663808;6592
 00070_019;number;rhg;670400;2368
-00070_020;;archive;672768;33600
+00070_020;dpoint_counter;archive;672768;33600
 00070_020_000;position_b_position_a_dpoint;ags;64;5248
 00070_020_001;position_b_position_a_dpoint;rhg;5312;5376
 00070_020_002;point;ags;10688;6336
@@ -16032,7 +16032,7 @@ id;name;type;offset;size
 00070_020_005;point;rhg;24960;1344
 00070_020_006;point;ags;26304;5952
 00070_020_007;point_jp;rhg;32256;1344
-00070_021;;archive;706368;178560
+00070_021;button_guide;archive;706368;178560
 00070_021_000;open_normal_close;ags;128;1600
 00070_021_001;open_normal_close;rhg;1728;64
 00070_021_002;text_color;ags;1792;11264
@@ -16061,7 +16061,7 @@ id;name;type;offset;size
 00070_031;k_b;rhg;992512;832
 00070_032;normal;ags;993344;1216
 00070_033;normal;rhg;994560;832
-00070_034;;archive;995392;5299072
+00070_034;character_select;archive;995392;5299072
 00070_034_000;menu_guide_head;ags;1088;7040
 00070_034_001;menu_guide_head;rhg;8128;64
 00070_034_002;main;ags;8192;1024
@@ -16317,7 +16317,7 @@ id;name;type;offset;size
 00070_034_252;broly_legendary_super_saiyan_portrait;rhg;5198400;49152
 00070_034_253;random_portrait;rhg;5247552;49152
 00070_034_254;random_icon;rhg;5296704;2368
-00070_035;;archive;6294464;1123456
+00070_035;ability_points;archive;6294464;1123456
 00070_035_000;icon_chara_name_customize_name;ags;320;10624
 00070_035_001;icon_chara_name_customize_name;rhg;10944;9472
 00070_035_002;thumb_s_question_notuse;ags;20416;45312
@@ -16393,7 +16393,7 @@ id;name;type;offset;size
 00070_035_072;open_normal;ags;1090944;1856
 00070_035_073;open_normal;rhg;1092800;1344
 00070_035_074;text;tbl;1094144;29312
-00070_036;;archive;7417920;404800
+00070_036;guide_screens;archive;7417920;404800
 00070_036_000;bg;ags;64;640
 00070_036_001;bg;rhg;704;66816
 00070_036_002;bg;ags;67520;640
@@ -123310,7 +123310,7 @@ id;name;type;offset;size
 01507_492_047;fx01_beam_1;fxs;68672;192
 01507_492_048;fx01_beam_1_colors;fxc;68864;192
 01507_493;skill_004;archive;925696;96896
-01507_493_000;;archive;192;70272
+01507_493_000;skill_model;archive;192;70272
 01507_493_000_000;;empty;1024;0
 01507_493_000_001;;empty;1024;0
 01507_493_000_002;model;pmdl;1024;2560
@@ -124312,7 +124312,7 @@ id;name;type;offset;size
 01508_492_047;fx01_beam_1;fxs;68672;192
 01508_492_048;fx01_beam_1_colors;fxc;68864;192
 01508_493;skill_004;archive;921152;96896
-01508_493_000;;archive;192;70272
+01508_493_000;skill_model;archive;192;70272
 01508_493_000_000;;empty;1024;0
 01508_493_000_001;;empty;1024;0
 01508_493_000_002;model;pmdl;1024;2560
@@ -146788,7 +146788,7 @@ id;name;type;offset;size
 01582_492_047;fx01_beam_1;fxs;64960;192
 01582_492_048;fx01_beam_1_colors;fxc;65152;192
 01582_493;skill_004;archive;1027072;76608
-01582_493_000;;archive;256;16128
+01582_493_000;skill_model;archive;256;16128
 01582_493_000_000;mesh;dbes;64;10816
 01582_493_000_001;textures;tex;10880;5248
 01582_493_001;;empty;16384;0
@@ -146849,7 +146849,7 @@ id;name;type;offset;size
 01582_493_056;fx01_lightning_2;fxs;75776;512
 01582_493_057;fx01_lightning_2_colors;fxc;76288;320
 01582_494;skill_005;archive;1103680;114816
-01582_494_000;;archive;128;82688
+01582_494_000;skill_model;archive;128;82688
 01582_494_000_000;;empty;1024;0
 01582_494_000_001;;empty;1024;0
 01582_494_000_002;model;pmdl;1024;11712
@@ -147821,7 +147821,7 @@ id;name;type;offset;size
 01583_492_047;fx01_beam_1;fxs;64960;192
 01583_492_048;fx01_beam_1_colors;fxc;65152;192
 01583_493;skill_004;archive;1027072;76608
-01583_493_000;;archive;256;16128
+01583_493_000;skill_model;archive;256;16128
 01583_493_000_000;mesh;dbes;64;10816
 01583_493_000_001;textures;tex;10880;5248
 01583_493_001;;empty;16384;0
@@ -147882,7 +147882,7 @@ id;name;type;offset;size
 01583_493_056;fx01_lightning_2;fxs;75776;512
 01583_493_057;fx01_lightning_2_colors;fxc;76288;320
 01583_494;skill_005;archive;1103680;114816
-01583_494_000;;archive;128;82688
+01583_494_000;skill_model;archive;128;82688
 01583_494_000_000;;empty;1024;0
 01583_494_000_001;;empty;1024;0
 01583_494_000_002;model;pmdl;1024;11712
@@ -170047,7 +170047,7 @@ id;name;type;offset;size
 01652_491_004;fx01_mesh_texture;tex;256;17536
 01652_491_005;fx01_mesh_1;v000;17792;1152
 01652_492;skill_003;archive;865344;96896
-01652_492_000;;archive;192;70272
+01652_492_000;skill_model;archive;192;70272
 01652_492_000_000;;empty;1024;0
 01652_492_000_001;;empty;1024;0
 01652_492_000_002;model;pmdl;1024;2560
@@ -170373,7 +170373,7 @@ id;name;type;offset;size
 01652_493_040;fx01_beam_1;fxs;49856;192
 01652_493_041;fx01_beam_1_colors;fxc;50048;192
 01652_494;skill_005;archive;1012480;109440
-01652_494_000;;archive;192;69120
+01652_494_000;skill_model;archive;192;69120
 01652_494_000_000;;empty;1024;0
 01652_494_000_001;;empty;1024;0
 01652_494_000_002;model;pmdl;1024;1408
@@ -171290,7 +171290,7 @@ id;name;type;offset;size
 01653_491_004;fx01_mesh_texture;tex;256;17536
 01653_491_005;fx01_mesh_1;v000;17792;1152
 01653_492;skill_003;archive;865344;96896
-01653_492_000;;archive;192;70272
+01653_492_000;skill_model;archive;192;70272
 01653_492_000_000;;empty;1024;0
 01653_492_000_001;;empty;1024;0
 01653_492_000_002;model;pmdl;1024;2560
@@ -171616,7 +171616,7 @@ id;name;type;offset;size
 01653_493_040;fx01_beam_1;fxs;49856;192
 01653_493_041;fx01_beam_1_colors;fxc;50048;192
 01653_494;skill_005;archive;1012480;109440
-01653_494_000;;archive;192;69120
+01653_494_000;skill_model;archive;192;69120
 01653_494_000_000;;empty;1024;0
 01653_494_000_001;;empty;1024;0
 01653_494_000_002;model;pmdl;1024;1408
@@ -179995,7 +179995,7 @@ id;name;type;offset;size
 01682_492_039;fx01_beam_1;fxs;51072;192
 01682_492_040;fx01_beam_1_colors;fxc;51264;192
 01682_493;skill_004;archive;1075072;68352
-01682_493_000;;archive;256;11456
+01682_493_000;skill_model;archive;256;11456
 01682_493_000_000;;empty;1024;0
 01682_493_000_001;;empty;1024;0
 01682_493_000_002;model;pmdl;1024;2048
@@ -181033,7 +181033,7 @@ id;name;type;offset;size
 01683_492_039;fx01_beam_1;fxs;51072;192
 01683_492_040;fx01_beam_1_colors;fxc;51264;192
 01683_493;skill_004;archive;1073344;68352
-01683_493_000;;archive;256;11456
+01683_493_000;skill_model;archive;256;11456
 01683_493_000_000;;empty;1024;0
 01683_493_000_001;;empty;1024;0
 01683_493_000_002;model;pmdl;1024;2048
@@ -183564,7 +183564,7 @@ id;name;type;offset;size
 01692_491_011;fx01_mesh_2;v000;23360;256
 01692_491_012;fx01_mesh_3;v000;23616;512
 01692_492;skill_003;archive;980672;126016
-01692_492_000;;archive;192;72384
+01692_492_000;skill_model;archive;192;72384
 01692_492_000_000;;empty;1024;0
 01692_492_000_001;;empty;1024;0
 01692_492_000_002;model;pmdl;1024;4672
@@ -184572,7 +184572,7 @@ id;name;type;offset;size
 01693_491_011;fx01_mesh_2;v000;23360;256
 01693_491_012;fx01_mesh_3;v000;23616;512
 01693_492;skill_003;archive;980672;126016
-01693_492_000;;archive;192;72384
+01693_492_000;skill_model;archive;192;72384
 01693_492_000_000;;empty;1024;0
 01693_492_000_001;;empty;1024;0
 01693_492_000_002;model;pmdl;1024;4672
@@ -188886,7 +188886,7 @@ id;name;type;offset;size
 01707_495_008_000;;empty;64;0
 01707_495_009;;archive;118208;64
 01707_495_009_000;;empty;64;0
-01707_495_010;;archive;118272;15936
+01707_495_010;drain_life_effect;archive;118272;15936
 01707_495_010_000;fx01_effect;fxh;128;640
 01707_495_010_001;fx01_particles_texture_1;tex;768;1408
 01707_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -189633,7 +189633,7 @@ id;name;type;offset;size
 01708_495_008_000;;empty;64;0
 01708_495_009;;archive;118208;64
 01708_495_009_000;;empty;64;0
-01708_495_010;;archive;118272;15936
+01708_495_010;drain_life_effect;archive;118272;15936
 01708_495_010_000;fx01_effect;fxh;128;640
 01708_495_010_001;fx01_particles_texture_1;tex;768;1408
 01708_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -190443,7 +190443,7 @@ id;name;type;offset;size
 01712_495_008_000;;empty;64;0
 01712_495_009;;archive;115904;64
 01712_495_009_000;;empty;64;0
-01712_495_010;;archive;115968;15936
+01712_495_010;drain_life_effect;archive;115968;15936
 01712_495_010_000;fx01_effect;fxh;128;640
 01712_495_010_001;fx01_particles_texture_1;tex;768;1408
 01712_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -191246,7 +191246,7 @@ id;name;type;offset;size
 01713_495_008_000;;empty;64;0
 01713_495_009;;archive;115904;64
 01713_495_009_000;;empty;64;0
-01713_495_010;;archive;115968;15936
+01713_495_010;drain_life_effect;archive;115968;15936
 01713_495_010_000;fx01_effect;fxh;128;640
 01713_495_010_001;fx01_particles_texture_1;tex;768;1408
 01713_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -195142,7 +195142,7 @@ id;name;type;offset;size
 01722_495_008_000;;empty;64;0
 01722_495_009;;archive;114176;64
 01722_495_009_000;;empty;64;0
-01722_495_010;;archive;114240;15936
+01722_495_010;drain_life_effect;archive;114240;15936
 01722_495_010_000;fx01_effect;fxh;128;640
 01722_495_010_001;fx01_particles_texture_1;tex;768;1408
 01722_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -195920,7 +195920,7 @@ id;name;type;offset;size
 01723_495_008_000;;empty;64;0
 01723_495_009;;archive;114176;64
 01723_495_009_000;;empty;64;0
-01723_495_010;;archive;114240;15936
+01723_495_010;drain_life_effect;archive;114240;15936
 01723_495_010_000;fx01_effect;fxh;128;640
 01723_495_010_001;fx01_particles_texture_1;tex;768;1408
 01723_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -196699,7 +196699,7 @@ id;name;type;offset;size
 01727_495_008_000;;empty;64;0
 01727_495_009;;archive;128448;64
 01727_495_009_000;;empty;64;0
-01727_495_010;;archive;128512;15936
+01727_495_010;drain_life_effect;archive;128512;15936
 01727_495_010_000;fx01_effect;fxh;128;640
 01727_495_010_001;fx01_particles_texture_1;tex;768;1408
 01727_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -197471,7 +197471,7 @@ id;name;type;offset;size
 01728_495_008_000;;empty;64;0
 01728_495_009;;archive;128448;64
 01728_495_009_000;;empty;64;0
-01728_495_010;;archive;128512;15936
+01728_495_010;drain_life_effect;archive;128512;15936
 01728_495_010_000;fx01_effect;fxh;128;640
 01728_495_010_001;fx01_particles_texture_1;tex;768;1408
 01728_495_010_002;fx01_particles_texture_2;tex;2176;2176
@@ -205866,7 +205866,7 @@ id;name;type;offset;size
 01757_493_054;fx01_lightning_2;fxs;78464;512
 01757_493_055;fx01_lightning_2_colors;fxc;78976;320
 01757_494;skill_005;archive;1075712;118912
-01757_494_000;;archive;192;81600
+01757_494_000;skill_model;archive;192;81600
 01757_494_000_000;;empty;1024;0
 01757_494_000_001;;empty;1024;0
 01757_494_000_002;model;pmdl;1024;10624
@@ -206894,7 +206894,7 @@ id;name;type;offset;size
 01758_493_054;fx01_lightning_2;fxs;78464;512
 01758_493_055;fx01_lightning_2_colors;fxc;78976;320
 01758_494;skill_005;archive;1075712;118912
-01758_494_000;;archive;192;81600
+01758_494_000;skill_model;archive;192;81600
 01758_494_000_000;;empty;1024;0
 01758_494_000_001;;empty;1024;0
 01758_494_000_002;model;pmdl;1024;10624
@@ -227155,7 +227155,7 @@ id;name;type;offset;size
 13767_003;shadow;tex;128448;2240
 13767_004;small_script_2;bbq;130688;320
 13767_005;small_script_1;bbq;131008;448
-13767_006;;archive;131456;119744
+13767_006;button_guide;archive;131456;119744
 13767_006_000;open_normal_close;ags;128;1600
 13767_006_001;open_normal_close;rhg;1728;64
 13767_006_002;text_color;ags;1792;11264
@@ -227179,7 +227179,7 @@ id;name;type;offset;size
 13768_003;shadow;tex;187776;2240
 13768_004;small_script_2;bbq;190016;320
 13768_005;small_script_1;bbq;190336;448
-13768_006;;archive;190784;119744
+13768_006;button_guide;archive;190784;119744
 13768_006_000;open_normal_close;ags;128;1600
 13768_006_001;open_normal_close;rhg;1728;64
 13768_006_002;text_color;ags;1792;11264
@@ -227203,7 +227203,7 @@ id;name;type;offset;size
 13769_003;shadow;tex;130880;2240
 13769_004;small_script_2;bbq;133120;320
 13769_005;small_script_1;bbq;133440;448
-13769_006;;archive;133888;119744
+13769_006;button_guide;archive;133888;119744
 13769_006_000;open_normal_close;ags;128;1600
 13769_006_001;open_normal_close;rhg;1728;64
 13769_006_002;text_color;ags;1792;11264
@@ -227227,7 +227227,7 @@ id;name;type;offset;size
 13770_003;shadow;tex;160384;2240
 13770_004;small_script_2;bbq;162624;320
 13770_005;small_script_1;bbq;162944;448
-13770_006;;archive;163392;119744
+13770_006;button_guide;archive;163392;119744
 13770_006_000;open_normal_close;ags;128;1600
 13770_006_001;open_normal_close;rhg;1728;64
 13770_006_002;text_color;ags;1792;11264
@@ -227251,7 +227251,7 @@ id;name;type;offset;size
 13771_003;shadow;tex;174784;2240
 13771_004;small_script_2;bbq;177024;320
 13771_005;small_script_1;bbq;177344;448
-13771_006;;archive;177792;119744
+13771_006;button_guide;archive;177792;119744
 13771_006_000;open_normal_close;ags;128;1600
 13771_006_001;open_normal_close;rhg;1728;64
 13771_006_002;text_color;ags;1792;11264
@@ -227275,7 +227275,7 @@ id;name;type;offset;size
 13772_003;shadow;tex;161280;2240
 13772_004;small_script_2;bbq;163520;320
 13772_005;small_script_1;bbq;163840;448
-13772_006;;archive;164288;119744
+13772_006;button_guide;archive;164288;119744
 13772_006_000;open_normal_close;ags;128;1600
 13772_006_001;open_normal_close;rhg;1728;64
 13772_006_002;text_color;ags;1792;11264
@@ -227299,7 +227299,7 @@ id;name;type;offset;size
 13773_003;shadow;tex;143744;2240
 13773_004;small_script_2;bbq;145984;320
 13773_005;small_script_1;bbq;146304;448
-13773_006;;archive;146752;119744
+13773_006;button_guide;archive;146752;119744
 13773_006_000;open_normal_close;ags;128;1600
 13773_006_001;open_normal_close;rhg;1728;64
 13773_006_002;text_color;ags;1792;11264
@@ -227323,7 +227323,7 @@ id;name;type;offset;size
 13774_003;shadow;tex;194624;2240
 13774_004;small_script_2;bbq;196864;320
 13774_005;small_script_1;bbq;197184;448
-13774_006;;archive;197632;119744
+13774_006;button_guide;archive;197632;119744
 13774_006_000;open_normal_close;ags;128;1600
 13774_006_001;open_normal_close;rhg;1728;64
 13774_006_002;text_color;ags;1792;11264
@@ -227347,7 +227347,7 @@ id;name;type;offset;size
 13775_003;shadow;tex;146176;2240
 13775_004;small_script_2;bbq;148416;320
 13775_005;small_script_1;bbq;148736;448
-13775_006;;archive;149184;119744
+13775_006;button_guide;archive;149184;119744
 13775_006_000;open_normal_close;ags;128;1600
 13775_006_001;open_normal_close;rhg;1728;64
 13775_006_002;text_color;ags;1792;11264
@@ -227371,7 +227371,7 @@ id;name;type;offset;size
 13776_003;shadow;tex;142208;2240
 13776_004;small_script_2;bbq;144448;320
 13776_005;small_script_1;bbq;144768;448
-13776_006;;archive;145216;119744
+13776_006;button_guide;archive;145216;119744
 13776_006_000;open_normal_close;ags;128;1600
 13776_006_001;open_normal_close;rhg;1728;64
 13776_006_002;text_color;ags;1792;11264
@@ -227395,7 +227395,7 @@ id;name;type;offset;size
 13777_003;shadow;tex;127680;2240
 13777_004;small_script_2;bbq;129920;320
 13777_005;small_script_1;bbq;130240;448
-13777_006;;archive;130688;119744
+13777_006;button_guide;archive;130688;119744
 13777_006_000;open_normal_close;ags;128;1600
 13777_006_001;open_normal_close;rhg;1728;64
 13777_006_002;text_color;ags;1792;11264
@@ -227419,7 +227419,7 @@ id;name;type;offset;size
 13778_003;shadow;tex;123712;2240
 13778_004;small_script_2;bbq;125952;320
 13778_005;small_script_1;bbq;126272;448
-13778_006;;archive;126720;119744
+13778_006;button_guide;archive;126720;119744
 13778_006_000;open_normal_close;ags;128;1600
 13778_006_001;open_normal_close;rhg;1728;64
 13778_006_002;text_color;ags;1792;11264
@@ -227443,7 +227443,7 @@ id;name;type;offset;size
 13779_003;shadow;tex;117824;2240
 13779_004;small_script_2;bbq;120064;320
 13779_005;small_script_1;bbq;120384;448
-13779_006;;archive;120832;119744
+13779_006;button_guide;archive;120832;119744
 13779_006_000;open_normal_close;ags;128;1600
 13779_006_001;open_normal_close;rhg;1728;64
 13779_006_002;text_color;ags;1792;11264
@@ -227467,7 +227467,7 @@ id;name;type;offset;size
 13780_003;shadow;tex;182080;2240
 13780_004;small_script_2;bbq;184320;320
 13780_005;small_script_1;bbq;184640;448
-13780_006;;archive;185088;119744
+13780_006;button_guide;archive;185088;119744
 13780_006_000;open_normal_close;ags;128;1600
 13780_006_001;open_normal_close;rhg;1728;64
 13780_006_002;text_color;ags;1792;11264
@@ -227491,7 +227491,7 @@ id;name;type;offset;size
 13781_003;shadow;tex;116928;2240
 13781_004;small_script_2;bbq;119168;320
 13781_005;small_script_1;bbq;119488;448
-13781_006;;archive;119936;119744
+13781_006;button_guide;archive;119936;119744
 13781_006_000;open_normal_close;ags;128;1600
 13781_006_001;open_normal_close;rhg;1728;64
 13781_006_002;text_color;ags;1792;11264
@@ -227515,7 +227515,7 @@ id;name;type;offset;size
 13782_003;shadow;tex;132992;2240
 13782_004;small_script_2;bbq;135232;320
 13782_005;small_script_1;bbq;135552;448
-13782_006;;archive;136000;119744
+13782_006;button_guide;archive;136000;119744
 13782_006_000;open_normal_close;ags;128;1600
 13782_006_001;open_normal_close;rhg;1728;64
 13782_006_002;text_color;ags;1792;11264
@@ -227539,7 +227539,7 @@ id;name;type;offset;size
 13783_003;shadow;tex;147520;2240
 13783_004;small_script_2;bbq;149760;320
 13783_005;small_script_1;bbq;150080;448
-13783_006;;archive;150528;119744
+13783_006;button_guide;archive;150528;119744
 13783_006_000;open_normal_close;ags;128;1600
 13783_006_001;open_normal_close;rhg;1728;64
 13783_006_002;text_color;ags;1792;11264
@@ -227563,7 +227563,7 @@ id;name;type;offset;size
 13784_003;shadow;tex;150976;2240
 13784_004;small_script_2;bbq;153216;320
 13784_005;small_script_1;bbq;153536;448
-13784_006;;archive;153984;119744
+13784_006;button_guide;archive;153984;119744
 13784_006_000;open_normal_close;ags;128;1600
 13784_006_001;open_normal_close;rhg;1728;64
 13784_006_002;text_color;ags;1792;11264
@@ -227587,7 +227587,7 @@ id;name;type;offset;size
 13785_003;shadow;tex;123200;2240
 13785_004;small_script_2;bbq;125440;320
 13785_005;small_script_1;bbq;125760;448
-13785_006;;archive;126208;119744
+13785_006;button_guide;archive;126208;119744
 13785_006_000;open_normal_close;ags;128;1600
 13785_006_001;open_normal_close;rhg;1728;64
 13785_006_002;text_color;ags;1792;11264
@@ -227611,7 +227611,7 @@ id;name;type;offset;size
 13786_003;shadow;tex;152064;2240
 13786_004;small_script_2;bbq;154304;320
 13786_005;small_script_1;bbq;154624;448
-13786_006;;archive;155072;119744
+13786_006;button_guide;archive;155072;119744
 13786_006_000;open_normal_close;ags;128;1600
 13786_006_001;open_normal_close;rhg;1728;64
 13786_006_002;text_color;ags;1792;11264
@@ -227635,7 +227635,7 @@ id;name;type;offset;size
 13787_003;shadow;tex;128576;2240
 13787_004;small_script_2;bbq;130816;320
 13787_005;small_script_1;bbq;131136;448
-13787_006;;archive;131584;119744
+13787_006;button_guide;archive;131584;119744
 13787_006_000;open_normal_close;ags;128;1600
 13787_006_001;open_normal_close;rhg;1728;64
 13787_006_002;text_color;ags;1792;11264
@@ -227659,7 +227659,7 @@ id;name;type;offset;size
 13788_003;shadow;tex;125632;2240
 13788_004;small_script_2;bbq;127872;320
 13788_005;small_script_1;bbq;128192;448
-13788_006;;archive;128640;119744
+13788_006;button_guide;archive;128640;119744
 13788_006_000;open_normal_close;ags;128;1600
 13788_006_001;open_normal_close;rhg;1728;64
 13788_006_002;text_color;ags;1792;11264
@@ -227683,7 +227683,7 @@ id;name;type;offset;size
 13789_003;shadow;tex;132736;2240
 13789_004;small_script_2;bbq;134976;320
 13789_005;small_script_1;bbq;135296;448
-13789_006;;archive;135744;119744
+13789_006;button_guide;archive;135744;119744
 13789_006_000;open_normal_close;ags;128;1600
 13789_006_001;open_normal_close;rhg;1728;64
 13789_006_002;text_color;ags;1792;11264
@@ -227707,7 +227707,7 @@ id;name;type;offset;size
 13790_003;shadow;tex;137152;2240
 13790_004;small_script_2;bbq;139392;320
 13790_005;small_script_1;bbq;139712;448
-13790_006;;archive;140160;119744
+13790_006;button_guide;archive;140160;119744
 13790_006_000;open_normal_close;ags;128;1600
 13790_006_001;open_normal_close;rhg;1728;64
 13790_006_002;text_color;ags;1792;11264
@@ -227731,7 +227731,7 @@ id;name;type;offset;size
 13791_003;shadow;tex;118912;2240
 13791_004;small_script_2;bbq;121152;320
 13791_005;small_script_1;bbq;121472;448
-13791_006;;archive;121920;119744
+13791_006;button_guide;archive;121920;119744
 13791_006_000;open_normal_close;ags;128;1600
 13791_006_001;open_normal_close;rhg;1728;64
 13791_006_002;text_color;ags;1792;11264
@@ -227755,7 +227755,7 @@ id;name;type;offset;size
 13792_003;shadow;tex;134656;2240
 13792_004;small_script_2;bbq;136896;320
 13792_005;small_script_1;bbq;137216;448
-13792_006;;archive;137664;119744
+13792_006;button_guide;archive;137664;119744
 13792_006_000;open_normal_close;ags;128;1600
 13792_006_001;open_normal_close;rhg;1728;64
 13792_006_002;text_color;ags;1792;11264
@@ -227779,7 +227779,7 @@ id;name;type;offset;size
 13793_003;shadow;tex;134208;2240
 13793_004;small_script_2;bbq;136448;320
 13793_005;small_script_1;bbq;136768;448
-13793_006;;archive;137216;119744
+13793_006;button_guide;archive;137216;119744
 13793_006_000;open_normal_close;ags;128;1600
 13793_006_001;open_normal_close;rhg;1728;64
 13793_006_002;text_color;ags;1792;11264
@@ -227803,7 +227803,7 @@ id;name;type;offset;size
 13794_003;shadow;tex;156800;2240
 13794_004;small_script_2;bbq;159040;320
 13794_005;small_script_1;bbq;159360;448
-13794_006;;archive;159808;119744
+13794_006;button_guide;archive;159808;119744
 13794_006_000;open_normal_close;ags;128;1600
 13794_006_001;open_normal_close;rhg;1728;64
 13794_006_002;text_color;ags;1792;11264
@@ -227827,7 +227827,7 @@ id;name;type;offset;size
 13795_003;shadow;tex;158208;2240
 13795_004;small_script_2;bbq;160448;320
 13795_005;small_script_1;bbq;160768;448
-13795_006;;archive;161216;119744
+13795_006;button_guide;archive;161216;119744
 13795_006_000;open_normal_close;ags;128;1600
 13795_006_001;open_normal_close;rhg;1728;64
 13795_006_002;text_color;ags;1792;11264
@@ -227851,7 +227851,7 @@ id;name;type;offset;size
 13796_003;shadow;tex;159360;2240
 13796_004;small_script_2;bbq;161600;320
 13796_005;small_script_1;bbq;161920;448
-13796_006;;archive;162368;119744
+13796_006;button_guide;archive;162368;119744
 13796_006_000;open_normal_close;ags;128;1600
 13796_006_001;open_normal_close;rhg;1728;64
 13796_006_002;text_color;ags;1792;11264
@@ -227875,7 +227875,7 @@ id;name;type;offset;size
 13797_003;shadow;tex;118016;2240
 13797_004;small_script_2;bbq;120256;320
 13797_005;small_script_1;bbq;120576;448
-13797_006;;archive;121024;119744
+13797_006;button_guide;archive;121024;119744
 13797_006_000;open_normal_close;ags;128;1600
 13797_006_001;open_normal_close;rhg;1728;64
 13797_006_002;text_color;ags;1792;11264
@@ -227899,7 +227899,7 @@ id;name;type;offset;size
 13798_003;shadow;tex;154688;2240
 13798_004;small_script_2;bbq;156928;320
 13798_005;small_script_1;bbq;157248;448
-13798_006;;archive;157696;119744
+13798_006;button_guide;archive;157696;119744
 13798_006_000;open_normal_close;ags;128;1600
 13798_006_001;open_normal_close;rhg;1728;64
 13798_006_002;text_color;ags;1792;11264
@@ -227923,7 +227923,7 @@ id;name;type;offset;size
 13799_003;shadow;tex;185344;2240
 13799_004;small_script_2;bbq;187584;320
 13799_005;small_script_1;bbq;187904;448
-13799_006;;archive;188352;119744
+13799_006;button_guide;archive;188352;119744
 13799_006_000;open_normal_close;ags;128;1600
 13799_006_001;open_normal_close;rhg;1728;64
 13799_006_002;text_color;ags;1792;11264
@@ -227947,7 +227947,7 @@ id;name;type;offset;size
 13800_003;shadow;tex;128832;2240
 13800_004;small_script_2;bbq;131072;320
 13800_005;small_script_1;bbq;131392;448
-13800_006;;archive;131840;178560
+13800_006;button_guide;archive;131840;178560
 13800_006_000;open_normal_close;ags;128;1600
 13800_006_001;open_normal_close;rhg;1728;64
 13800_006_002;text_color;ags;1792;11264
@@ -227971,7 +227971,7 @@ id;name;type;offset;size
 13801_003;shadow;tex;188160;2240
 13801_004;small_script_2;bbq;190400;320
 13801_005;small_script_1;bbq;190720;448
-13801_006;;archive;191168;178560
+13801_006;button_guide;archive;191168;178560
 13801_006_000;open_normal_close;ags;128;1600
 13801_006_001;open_normal_close;rhg;1728;64
 13801_006_002;text_color;ags;1792;11264
@@ -227995,7 +227995,7 @@ id;name;type;offset;size
 13802_003;shadow;tex;131392;2240
 13802_004;small_script_2;bbq;133632;320
 13802_005;small_script_1;bbq;133952;448
-13802_006;;archive;134400;178560
+13802_006;button_guide;archive;134400;178560
 13802_006_000;open_normal_close;ags;128;1600
 13802_006_001;open_normal_close;rhg;1728;64
 13802_006_002;text_color;ags;1792;11264
@@ -228019,7 +228019,7 @@ id;name;type;offset;size
 13803_003;shadow;tex;160448;2240
 13803_004;small_script_2;bbq;162688;320
 13803_005;small_script_1;bbq;163008;448
-13803_006;;archive;163456;178560
+13803_006;button_guide;archive;163456;178560
 13803_006_000;open_normal_close;ags;128;1600
 13803_006_001;open_normal_close;rhg;1728;64
 13803_006_002;text_color;ags;1792;11264
@@ -228043,7 +228043,7 @@ id;name;type;offset;size
 13804_003;shadow;tex;174912;2240
 13804_004;small_script_2;bbq;177152;320
 13804_005;small_script_1;bbq;177472;448
-13804_006;;archive;177920;178560
+13804_006;button_guide;archive;177920;178560
 13804_006_000;open_normal_close;ags;128;1600
 13804_006_001;open_normal_close;rhg;1728;64
 13804_006_002;text_color;ags;1792;11264
@@ -228067,7 +228067,7 @@ id;name;type;offset;size
 13805_003;shadow;tex;161280;2240
 13805_004;small_script_2;bbq;163520;320
 13805_005;small_script_1;bbq;163840;448
-13805_006;;archive;164288;178560
+13805_006;button_guide;archive;164288;178560
 13805_006_000;open_normal_close;ags;128;1600
 13805_006_001;open_normal_close;rhg;1728;64
 13805_006_002;text_color;ags;1792;11264
@@ -228091,7 +228091,7 @@ id;name;type;offset;size
 13806_003;shadow;tex;143552;2240
 13806_004;small_script_2;bbq;145792;320
 13806_005;small_script_1;bbq;146112;448
-13806_006;;archive;146560;178560
+13806_006;button_guide;archive;146560;178560
 13806_006_000;open_normal_close;ags;128;1600
 13806_006_001;open_normal_close;rhg;1728;64
 13806_006_002;text_color;ags;1792;11264
@@ -228115,7 +228115,7 @@ id;name;type;offset;size
 13807_003;shadow;tex;195392;2240
 13807_004;small_script_2;bbq;197632;320
 13807_005;small_script_1;bbq;197952;448
-13807_006;;archive;198400;178560
+13807_006;button_guide;archive;198400;178560
 13807_006_000;open_normal_close;ags;128;1600
 13807_006_001;open_normal_close;rhg;1728;64
 13807_006_002;text_color;ags;1792;11264
@@ -228139,7 +228139,7 @@ id;name;type;offset;size
 13808_003;shadow;tex;146368;2240
 13808_004;small_script_2;bbq;148608;320
 13808_005;small_script_1;bbq;148928;448
-13808_006;;archive;149376;178560
+13808_006;button_guide;archive;149376;178560
 13808_006_000;open_normal_close;ags;128;1600
 13808_006_001;open_normal_close;rhg;1728;64
 13808_006_002;text_color;ags;1792;11264
@@ -228163,7 +228163,7 @@ id;name;type;offset;size
 13809_003;shadow;tex;142400;2240
 13809_004;small_script_2;bbq;144640;320
 13809_005;small_script_1;bbq;144960;448
-13809_006;;archive;145408;178560
+13809_006;button_guide;archive;145408;178560
 13809_006_000;open_normal_close;ags;128;1600
 13809_006_001;open_normal_close;rhg;1728;64
 13809_006_002;text_color;ags;1792;11264
@@ -228187,7 +228187,7 @@ id;name;type;offset;size
 13810_003;shadow;tex;127872;2240
 13810_004;small_script_2;bbq;130112;320
 13810_005;small_script_1;bbq;130432;448
-13810_006;;archive;130880;178560
+13810_006;button_guide;archive;130880;178560
 13810_006_000;open_normal_close;ags;128;1600
 13810_006_001;open_normal_close;rhg;1728;64
 13810_006_002;text_color;ags;1792;11264
@@ -228211,7 +228211,7 @@ id;name;type;offset;size
 13811_003;shadow;tex;123904;2240
 13811_004;small_script_2;bbq;126144;320
 13811_005;small_script_1;bbq;126464;448
-13811_006;;archive;126912;178560
+13811_006;button_guide;archive;126912;178560
 13811_006_000;open_normal_close;ags;128;1600
 13811_006_001;open_normal_close;rhg;1728;64
 13811_006_002;text_color;ags;1792;11264
@@ -228235,7 +228235,7 @@ id;name;type;offset;size
 13812_003;shadow;tex;118272;2240
 13812_004;small_script_2;bbq;120512;320
 13812_005;small_script_1;bbq;120832;448
-13812_006;;archive;121280;178560
+13812_006;button_guide;archive;121280;178560
 13812_006_000;open_normal_close;ags;128;1600
 13812_006_001;open_normal_close;rhg;1728;64
 13812_006_002;text_color;ags;1792;11264
@@ -228259,7 +228259,7 @@ id;name;type;offset;size
 13813_003;shadow;tex;182272;2240
 13813_004;small_script_2;bbq;184512;320
 13813_005;small_script_1;bbq;184832;448
-13813_006;;archive;185280;178560
+13813_006;button_guide;archive;185280;178560
 13813_006_000;open_normal_close;ags;128;1600
 13813_006_001;open_normal_close;rhg;1728;64
 13813_006_002;text_color;ags;1792;11264
@@ -228283,7 +228283,7 @@ id;name;type;offset;size
 13814_003;shadow;tex;117120;2240
 13814_004;small_script_2;bbq;119360;320
 13814_005;small_script_1;bbq;119680;448
-13814_006;;archive;120128;178560
+13814_006;button_guide;archive;120128;178560
 13814_006_000;open_normal_close;ags;128;1600
 13814_006_001;open_normal_close;rhg;1728;64
 13814_006_002;text_color;ags;1792;11264
@@ -228307,7 +228307,7 @@ id;name;type;offset;size
 13815_003;shadow;tex;132992;2240
 13815_004;small_script_2;bbq;135232;320
 13815_005;small_script_1;bbq;135552;448
-13815_006;;archive;136000;178560
+13815_006;button_guide;archive;136000;178560
 13815_006_000;open_normal_close;ags;128;1600
 13815_006_001;open_normal_close;rhg;1728;64
 13815_006_002;text_color;ags;1792;11264
@@ -228331,7 +228331,7 @@ id;name;type;offset;size
 13816_003;shadow;tex;147712;2240
 13816_004;small_script_2;bbq;149952;320
 13816_005;small_script_1;bbq;150272;448
-13816_006;;archive;150720;178560
+13816_006;button_guide;archive;150720;178560
 13816_006_000;open_normal_close;ags;128;1600
 13816_006_001;open_normal_close;rhg;1728;64
 13816_006_002;text_color;ags;1792;11264
@@ -228355,7 +228355,7 @@ id;name;type;offset;size
 13817_003;shadow;tex;151488;2240
 13817_004;small_script_2;bbq;153728;320
 13817_005;small_script_1;bbq;154048;448
-13817_006;;archive;154496;178560
+13817_006;button_guide;archive;154496;178560
 13817_006_000;open_normal_close;ags;128;1600
 13817_006_001;open_normal_close;rhg;1728;64
 13817_006_002;text_color;ags;1792;11264
@@ -228379,7 +228379,7 @@ id;name;type;offset;size
 13818_003;shadow;tex;123264;2240
 13818_004;small_script_2;bbq;125504;320
 13818_005;small_script_1;bbq;125824;448
-13818_006;;archive;126272;178560
+13818_006;button_guide;archive;126272;178560
 13818_006_000;open_normal_close;ags;128;1600
 13818_006_001;open_normal_close;rhg;1728;64
 13818_006_002;text_color;ags;1792;11264
@@ -228403,7 +228403,7 @@ id;name;type;offset;size
 13819_003;shadow;tex;152576;2240
 13819_004;small_script_2;bbq;154816;320
 13819_005;small_script_1;bbq;155136;448
-13819_006;;archive;155584;178560
+13819_006;button_guide;archive;155584;178560
 13819_006_000;open_normal_close;ags;128;1600
 13819_006_001;open_normal_close;rhg;1728;64
 13819_006_002;text_color;ags;1792;11264
@@ -228427,7 +228427,7 @@ id;name;type;offset;size
 13820_003;shadow;tex;128704;2240
 13820_004;small_script_2;bbq;130944;320
 13820_005;small_script_1;bbq;131264;448
-13820_006;;archive;131712;178560
+13820_006;button_guide;archive;131712;178560
 13820_006_000;open_normal_close;ags;128;1600
 13820_006_001;open_normal_close;rhg;1728;64
 13820_006_002;text_color;ags;1792;11264
@@ -228451,7 +228451,7 @@ id;name;type;offset;size
 13821_003;shadow;tex;125568;2240
 13821_004;small_script_2;bbq;127808;320
 13821_005;small_script_1;bbq;128128;448
-13821_006;;archive;128576;178560
+13821_006;button_guide;archive;128576;178560
 13821_006_000;open_normal_close;ags;128;1600
 13821_006_001;open_normal_close;rhg;1728;64
 13821_006_002;text_color;ags;1792;11264
@@ -228475,7 +228475,7 @@ id;name;type;offset;size
 13822_003;shadow;tex;132800;2240
 13822_004;small_script_2;bbq;135040;320
 13822_005;small_script_1;bbq;135360;448
-13822_006;;archive;135808;178560
+13822_006;button_guide;archive;135808;178560
 13822_006_000;open_normal_close;ags;128;1600
 13822_006_001;open_normal_close;rhg;1728;64
 13822_006_002;text_color;ags;1792;11264
@@ -228499,7 +228499,7 @@ id;name;type;offset;size
 13823_003;shadow;tex;137344;2240
 13823_004;small_script_2;bbq;139584;320
 13823_005;small_script_1;bbq;139904;448
-13823_006;;archive;140352;178560
+13823_006;button_guide;archive;140352;178560
 13823_006_000;open_normal_close;ags;128;1600
 13823_006_001;open_normal_close;rhg;1728;64
 13823_006_002;text_color;ags;1792;11264
@@ -228523,7 +228523,7 @@ id;name;type;offset;size
 13824_003;shadow;tex;119040;2240
 13824_004;small_script_2;bbq;121280;320
 13824_005;small_script_1;bbq;121600;448
-13824_006;;archive;122048;178560
+13824_006;button_guide;archive;122048;178560
 13824_006_000;open_normal_close;ags;128;1600
 13824_006_001;open_normal_close;rhg;1728;64
 13824_006_002;text_color;ags;1792;11264
@@ -228547,7 +228547,7 @@ id;name;type;offset;size
 13825_003;shadow;tex;134976;2240
 13825_004;small_script_2;bbq;137216;320
 13825_005;small_script_1;bbq;137536;448
-13825_006;;archive;137984;178560
+13825_006;button_guide;archive;137984;178560
 13825_006_000;open_normal_close;ags;128;1600
 13825_006_001;open_normal_close;rhg;1728;64
 13825_006_002;text_color;ags;1792;11264
@@ -228571,7 +228571,7 @@ id;name;type;offset;size
 13826_003;shadow;tex;134528;2240
 13826_004;small_script_2;bbq;136768;320
 13826_005;small_script_1;bbq;137088;448
-13826_006;;archive;137536;178560
+13826_006;button_guide;archive;137536;178560
 13826_006_000;open_normal_close;ags;128;1600
 13826_006_001;open_normal_close;rhg;1728;64
 13826_006_002;text_color;ags;1792;11264
@@ -228595,7 +228595,7 @@ id;name;type;offset;size
 13827_003;shadow;tex;156928;2240
 13827_004;small_script_2;bbq;159168;320
 13827_005;small_script_1;bbq;159488;448
-13827_006;;archive;159936;178560
+13827_006;button_guide;archive;159936;178560
 13827_006_000;open_normal_close;ags;128;1600
 13827_006_001;open_normal_close;rhg;1728;64
 13827_006_002;text_color;ags;1792;11264
@@ -228619,7 +228619,7 @@ id;name;type;offset;size
 13828_003;shadow;tex;158464;2240
 13828_004;small_script_2;bbq;160704;320
 13828_005;small_script_1;bbq;161024;448
-13828_006;;archive;161472;178560
+13828_006;button_guide;archive;161472;178560
 13828_006_000;open_normal_close;ags;128;1600
 13828_006_001;open_normal_close;rhg;1728;64
 13828_006_002;text_color;ags;1792;11264
@@ -228643,7 +228643,7 @@ id;name;type;offset;size
 13829_003;shadow;tex;159296;2240
 13829_004;small_script_2;bbq;161536;320
 13829_005;small_script_1;bbq;161856;448
-13829_006;;archive;162304;178560
+13829_006;button_guide;archive;162304;178560
 13829_006_000;open_normal_close;ags;128;1600
 13829_006_001;open_normal_close;rhg;1728;64
 13829_006_002;text_color;ags;1792;11264
@@ -228667,7 +228667,7 @@ id;name;type;offset;size
 13830_003;shadow;tex;118208;2240
 13830_004;small_script_2;bbq;120448;320
 13830_005;small_script_1;bbq;120768;448
-13830_006;;archive;121216;178560
+13830_006;button_guide;archive;121216;178560
 13830_006_000;open_normal_close;ags;128;1600
 13830_006_001;open_normal_close;rhg;1728;64
 13830_006_002;text_color;ags;1792;11264
@@ -228691,7 +228691,7 @@ id;name;type;offset;size
 13831_003;shadow;tex;154944;2240
 13831_004;small_script_2;bbq;157184;320
 13831_005;small_script_1;bbq;157504;448
-13831_006;;archive;157952;178560
+13831_006;button_guide;archive;157952;178560
 13831_006_000;open_normal_close;ags;128;1600
 13831_006_001;open_normal_close;rhg;1728;64
 13831_006_002;text_color;ags;1792;11264
@@ -228715,7 +228715,7 @@ id;name;type;offset;size
 13832_003;shadow;tex;185344;2240
 13832_004;small_script_2;bbq;187584;320
 13832_005;small_script_1;bbq;187904;448
-13832_006;;archive;188352;178560
+13832_006;button_guide;archive;188352;178560
 13832_006_000;open_normal_close;ags;128;1600
 13832_006_001;open_normal_close;rhg;1728;64
 13832_006_002;text_color;ags;1792;11264
@@ -228739,7 +228739,7 @@ id;name;type;offset;size
 13833_003;shadow;tex;136896;2240
 13833_004;small_script_2;bbq;139136;320
 13833_005;small_script_1;bbq;139456;448
-13833_006;;archive;139904;178560
+13833_006;button_guide;archive;139904;178560
 13833_006_000;open_normal_close;ags;128;1600
 13833_006_001;open_normal_close;rhg;1728;64
 13833_006_002;text_color;ags;1792;11264
@@ -228763,7 +228763,7 @@ id;name;type;offset;size
 13834_003;shadow;tex;196224;2240
 13834_004;small_script_2;bbq;198464;320
 13834_005;small_script_1;bbq;198784;448
-13834_006;;archive;199232;178560
+13834_006;button_guide;archive;199232;178560
 13834_006_000;open_normal_close;ags;128;1600
 13834_006_001;open_normal_close;rhg;1728;64
 13834_006_002;text_color;ags;1792;11264
@@ -228787,7 +228787,7 @@ id;name;type;offset;size
 13835_003;shadow;tex;138304;2240
 13835_004;small_script_2;bbq;140544;320
 13835_005;small_script_1;bbq;140864;448
-13835_006;;archive;141312;178560
+13835_006;button_guide;archive;141312;178560
 13835_006_000;open_normal_close;ags;128;1600
 13835_006_001;open_normal_close;rhg;1728;64
 13835_006_002;text_color;ags;1792;11264
@@ -228811,7 +228811,7 @@ id;name;type;offset;size
 13836_003;shadow;tex;167424;2240
 13836_004;small_script_2;bbq;169664;320
 13836_005;small_script_1;bbq;169984;448
-13836_006;;archive;170432;178560
+13836_006;button_guide;archive;170432;178560
 13836_006_000;open_normal_close;ags;128;1600
 13836_006_001;open_normal_close;rhg;1728;64
 13836_006_002;text_color;ags;1792;11264
@@ -228835,7 +228835,7 @@ id;name;type;offset;size
 13837_003;shadow;tex;182144;2240
 13837_004;small_script_2;bbq;184384;320
 13837_005;small_script_1;bbq;184704;448
-13837_006;;archive;185152;178560
+13837_006;button_guide;archive;185152;178560
 13837_006_000;open_normal_close;ags;128;1600
 13837_006_001;open_normal_close;rhg;1728;64
 13837_006_002;text_color;ags;1792;11264
@@ -228859,7 +228859,7 @@ id;name;type;offset;size
 13838_003;shadow;tex;168960;2240
 13838_004;small_script_2;bbq;171200;320
 13838_005;small_script_1;bbq;171520;448
-13838_006;;archive;171968;178560
+13838_006;button_guide;archive;171968;178560
 13838_006_000;open_normal_close;ags;128;1600
 13838_006_001;open_normal_close;rhg;1728;64
 13838_006_002;text_color;ags;1792;11264
@@ -228883,7 +228883,7 @@ id;name;type;offset;size
 13839_003;shadow;tex;150848;2240
 13839_004;small_script_2;bbq;153088;320
 13839_005;small_script_1;bbq;153408;448
-13839_006;;archive;153856;178560
+13839_006;button_guide;archive;153856;178560
 13839_006_000;open_normal_close;ags;128;1600
 13839_006_001;open_normal_close;rhg;1728;64
 13839_006_002;text_color;ags;1792;11264
@@ -228907,7 +228907,7 @@ id;name;type;offset;size
 13840_003;shadow;tex;202880;2240
 13840_004;small_script_2;bbq;205120;320
 13840_005;small_script_1;bbq;205440;448
-13840_006;;archive;205888;178560
+13840_006;button_guide;archive;205888;178560
 13840_006_000;open_normal_close;ags;128;1600
 13840_006_001;open_normal_close;rhg;1728;64
 13840_006_002;text_color;ags;1792;11264
@@ -228931,7 +228931,7 @@ id;name;type;offset;size
 13841_003;shadow;tex;153472;2240
 13841_004;small_script_2;bbq;155712;320
 13841_005;small_script_1;bbq;156032;448
-13841_006;;archive;156480;178560
+13841_006;button_guide;archive;156480;178560
 13841_006_000;open_normal_close;ags;128;1600
 13841_006_001;open_normal_close;rhg;1728;64
 13841_006_002;text_color;ags;1792;11264
@@ -228955,7 +228955,7 @@ id;name;type;offset;size
 13842_003;shadow;tex;149184;2240
 13842_004;small_script_2;bbq;151424;320
 13842_005;small_script_1;bbq;151744;448
-13842_006;;archive;152192;178560
+13842_006;button_guide;archive;152192;178560
 13842_006_000;open_normal_close;ags;128;1600
 13842_006_001;open_normal_close;rhg;1728;64
 13842_006_002;text_color;ags;1792;11264
@@ -228979,7 +228979,7 @@ id;name;type;offset;size
 13843_003;shadow;tex;134336;2240
 13843_004;small_script_2;bbq;136576;320
 13843_005;small_script_1;bbq;136896;448
-13843_006;;archive;137344;178560
+13843_006;button_guide;archive;137344;178560
 13843_006_000;open_normal_close;ags;128;1600
 13843_006_001;open_normal_close;rhg;1728;64
 13843_006_002;text_color;ags;1792;11264
@@ -229003,7 +229003,7 @@ id;name;type;offset;size
 13844_003;shadow;tex;130432;2240
 13844_004;small_script_2;bbq;132672;320
 13844_005;small_script_1;bbq;132992;448
-13844_006;;archive;133440;178560
+13844_006;button_guide;archive;133440;178560
 13844_006_000;open_normal_close;ags;128;1600
 13844_006_001;open_normal_close;rhg;1728;64
 13844_006_002;text_color;ags;1792;11264
@@ -229027,7 +229027,7 @@ id;name;type;offset;size
 13845_003;shadow;tex;124544;2240
 13845_004;small_script_2;bbq;126784;320
 13845_005;small_script_1;bbq;127104;448
-13845_006;;archive;127552;178560
+13845_006;button_guide;archive;127552;178560
 13845_006_000;open_normal_close;ags;128;1600
 13845_006_001;open_normal_close;rhg;1728;64
 13845_006_002;text_color;ags;1792;11264
@@ -229051,7 +229051,7 @@ id;name;type;offset;size
 13846_003;shadow;tex;189632;2240
 13846_004;small_script_2;bbq;191872;320
 13846_005;small_script_1;bbq;192192;448
-13846_006;;archive;192640;178560
+13846_006;button_guide;archive;192640;178560
 13846_006_000;open_normal_close;ags;128;1600
 13846_006_001;open_normal_close;rhg;1728;64
 13846_006_002;text_color;ags;1792;11264
@@ -229075,7 +229075,7 @@ id;name;type;offset;size
 13847_003;shadow;tex;123392;2240
 13847_004;small_script_2;bbq;125632;320
 13847_005;small_script_1;bbq;125952;448
-13847_006;;archive;126400;178560
+13847_006;button_guide;archive;126400;178560
 13847_006_000;open_normal_close;ags;128;1600
 13847_006_001;open_normal_close;rhg;1728;64
 13847_006_002;text_color;ags;1792;11264
@@ -229099,7 +229099,7 @@ id;name;type;offset;size
 13848_003;shadow;tex;139968;2240
 13848_004;small_script_2;bbq;142208;320
 13848_005;small_script_1;bbq;142528;448
-13848_006;;archive;142976;178560
+13848_006;button_guide;archive;142976;178560
 13848_006_000;open_normal_close;ags;128;1600
 13848_006_001;open_normal_close;rhg;1728;64
 13848_006_002;text_color;ags;1792;11264
@@ -229123,7 +229123,7 @@ id;name;type;offset;size
 13849_003;shadow;tex;155136;2240
 13849_004;small_script_2;bbq;157376;320
 13849_005;small_script_1;bbq;157696;448
-13849_006;;archive;158144;178560
+13849_006;button_guide;archive;158144;178560
 13849_006_000;open_normal_close;ags;128;1600
 13849_006_001;open_normal_close;rhg;1728;64
 13849_006_002;text_color;ags;1792;11264
@@ -229147,7 +229147,7 @@ id;name;type;offset;size
 13850_003;shadow;tex;158400;2240
 13850_004;small_script_2;bbq;160640;320
 13850_005;small_script_1;bbq;160960;448
-13850_006;;archive;161408;178560
+13850_006;button_guide;archive;161408;178560
 13850_006_000;open_normal_close;ags;128;1600
 13850_006_001;open_normal_close;rhg;1728;64
 13850_006_002;text_color;ags;1792;11264
@@ -229171,7 +229171,7 @@ id;name;type;offset;size
 13851_003;shadow;tex;129920;2240
 13851_004;small_script_2;bbq;132160;320
 13851_005;small_script_1;bbq;132480;448
-13851_006;;archive;132928;178560
+13851_006;button_guide;archive;132928;178560
 13851_006_000;open_normal_close;ags;128;1600
 13851_006_001;open_normal_close;rhg;1728;64
 13851_006_002;text_color;ags;1792;11264
@@ -229195,7 +229195,7 @@ id;name;type;offset;size
 13852_003;shadow;tex;159744;2240
 13852_004;small_script_2;bbq;161984;320
 13852_005;small_script_1;bbq;162304;448
-13852_006;;archive;162752;178560
+13852_006;button_guide;archive;162752;178560
 13852_006_000;open_normal_close;ags;128;1600
 13852_006_001;open_normal_close;rhg;1728;64
 13852_006_002;text_color;ags;1792;11264
@@ -229219,7 +229219,7 @@ id;name;type;offset;size
 13853_003;shadow;tex;135232;2240
 13853_004;small_script_2;bbq;137472;320
 13853_005;small_script_1;bbq;137792;448
-13853_006;;archive;138240;178560
+13853_006;button_guide;archive;138240;178560
 13853_006_000;open_normal_close;ags;128;1600
 13853_006_001;open_normal_close;rhg;1728;64
 13853_006_002;text_color;ags;1792;11264
@@ -229243,7 +229243,7 @@ id;name;type;offset;size
 13854_003;shadow;tex;132544;2240
 13854_004;small_script_2;bbq;134784;320
 13854_005;small_script_1;bbq;135104;448
-13854_006;;archive;135552;178560
+13854_006;button_guide;archive;135552;178560
 13854_006_000;open_normal_close;ags;128;1600
 13854_006_001;open_normal_close;rhg;1728;64
 13854_006_002;text_color;ags;1792;11264
@@ -229267,7 +229267,7 @@ id;name;type;offset;size
 13855_003;shadow;tex;139648;2240
 13855_004;small_script_2;bbq;141888;320
 13855_005;small_script_1;bbq;142208;448
-13855_006;;archive;142656;178560
+13855_006;button_guide;archive;142656;178560
 13855_006_000;open_normal_close;ags;128;1600
 13855_006_001;open_normal_close;rhg;1728;64
 13855_006_002;text_color;ags;1792;11264
@@ -229291,7 +229291,7 @@ id;name;type;offset;size
 13856_003;shadow;tex;143872;2240
 13856_004;small_script_2;bbq;146112;320
 13856_005;small_script_1;bbq;146432;448
-13856_006;;archive;146880;178560
+13856_006;button_guide;archive;146880;178560
 13856_006_000;open_normal_close;ags;128;1600
 13856_006_001;open_normal_close;rhg;1728;64
 13856_006_002;text_color;ags;1792;11264
@@ -229315,7 +229315,7 @@ id;name;type;offset;size
 13857_003;shadow;tex;125696;2240
 13857_004;small_script_2;bbq;127936;320
 13857_005;small_script_1;bbq;128256;448
-13857_006;;archive;128704;178560
+13857_006;button_guide;archive;128704;178560
 13857_006_000;open_normal_close;ags;128;1600
 13857_006_001;open_normal_close;rhg;1728;64
 13857_006_002;text_color;ags;1792;11264
@@ -229339,7 +229339,7 @@ id;name;type;offset;size
 13858_003;shadow;tex;141952;2240
 13858_004;small_script_2;bbq;144192;320
 13858_005;small_script_1;bbq;144512;448
-13858_006;;archive;144960;178560
+13858_006;button_guide;archive;144960;178560
 13858_006_000;open_normal_close;ags;128;1600
 13858_006_001;open_normal_close;rhg;1728;64
 13858_006_002;text_color;ags;1792;11264
@@ -229363,7 +229363,7 @@ id;name;type;offset;size
 13859_003;shadow;tex;140800;2240
 13859_004;small_script_2;bbq;143040;320
 13859_005;small_script_1;bbq;143360;448
-13859_006;;archive;143808;178560
+13859_006;button_guide;archive;143808;178560
 13859_006_000;open_normal_close;ags;128;1600
 13859_006_001;open_normal_close;rhg;1728;64
 13859_006_002;text_color;ags;1792;11264
@@ -229387,7 +229387,7 @@ id;name;type;offset;size
 13860_003;shadow;tex;163776;2240
 13860_004;small_script_2;bbq;166016;320
 13860_005;small_script_1;bbq;166336;448
-13860_006;;archive;166784;178560
+13860_006;button_guide;archive;166784;178560
 13860_006_000;open_normal_close;ags;128;1600
 13860_006_001;open_normal_close;rhg;1728;64
 13860_006_002;text_color;ags;1792;11264
@@ -229411,7 +229411,7 @@ id;name;type;offset;size
 13861_003;shadow;tex;165824;2240
 13861_004;small_script_2;bbq;168064;320
 13861_005;small_script_1;bbq;168384;448
-13861_006;;archive;168832;178560
+13861_006;button_guide;archive;168832;178560
 13861_006_000;open_normal_close;ags;128;1600
 13861_006_001;open_normal_close;rhg;1728;64
 13861_006_002;text_color;ags;1792;11264
@@ -229435,7 +229435,7 @@ id;name;type;offset;size
 13862_003;shadow;tex;166336;2240
 13862_004;small_script_2;bbq;168576;320
 13862_005;small_script_1;bbq;168896;448
-13862_006;;archive;169344;178560
+13862_006;button_guide;archive;169344;178560
 13862_006_000;open_normal_close;ags;128;1600
 13862_006_001;open_normal_close;rhg;1728;64
 13862_006_002;text_color;ags;1792;11264
@@ -229459,7 +229459,7 @@ id;name;type;offset;size
 13863_003;shadow;tex;124672;2240
 13863_004;small_script_2;bbq;126912;320
 13863_005;small_script_1;bbq;127232;448
-13863_006;;archive;127680;178560
+13863_006;button_guide;archive;127680;178560
 13863_006_000;open_normal_close;ags;128;1600
 13863_006_001;open_normal_close;rhg;1728;64
 13863_006_002;text_color;ags;1792;11264
@@ -229483,7 +229483,7 @@ id;name;type;offset;size
 13864_003;shadow;tex;161728;2240
 13864_004;small_script_2;bbq;163968;320
 13864_005;small_script_1;bbq;164288;448
-13864_006;;archive;164736;178560
+13864_006;button_guide;archive;164736;178560
 13864_006_000;open_normal_close;ags;128;1600
 13864_006_001;open_normal_close;rhg;1728;64
 13864_006_002;text_color;ags;1792;11264
@@ -229507,7 +229507,7 @@ id;name;type;offset;size
 13865_003;shadow;tex;185344;2240
 13865_004;small_script_2;bbq;187584;320
 13865_005;small_script_1;bbq;187904;448
-13865_006;;archive;188352;178560
+13865_006;button_guide;archive;188352;178560
 13865_006_000;open_normal_close;ags;128;1600
 13865_006_001;open_normal_close;rhg;1728;64
 13865_006_002;text_color;ags;1792;11264
@@ -229531,7 +229531,7 @@ id;name;type;offset;size
 13866_003;shadow;tex;140864;2240
 13866_004;small_script_2;bbq;143104;320
 13866_005;small_script_1;bbq;143424;448
-13866_006;;archive;143872;178560
+13866_006;button_guide;archive;143872;178560
 13866_006_000;open_normal_close;ags;128;1600
 13866_006_001;open_normal_close;rhg;1728;64
 13866_006_002;text_color;ags;1792;11264
@@ -229555,7 +229555,7 @@ id;name;type;offset;size
 13867_003;shadow;tex;200192;2240
 13867_004;small_script_2;bbq;202432;320
 13867_005;small_script_1;bbq;202752;448
-13867_006;;archive;203200;178560
+13867_006;button_guide;archive;203200;178560
 13867_006_000;open_normal_close;ags;128;1600
 13867_006_001;open_normal_close;rhg;1728;64
 13867_006_002;text_color;ags;1792;11264
@@ -229579,7 +229579,7 @@ id;name;type;offset;size
 13868_003;shadow;tex;140864;2240
 13868_004;small_script_2;bbq;143104;320
 13868_005;small_script_1;bbq;143424;448
-13868_006;;archive;143872;178560
+13868_006;button_guide;archive;143872;178560
 13868_006_000;open_normal_close;ags;128;1600
 13868_006_001;open_normal_close;rhg;1728;64
 13868_006_002;text_color;ags;1792;11264
@@ -229603,7 +229603,7 @@ id;name;type;offset;size
 13869_003;shadow;tex;171264;2240
 13869_004;small_script_2;bbq;173504;320
 13869_005;small_script_1;bbq;173824;448
-13869_006;;archive;174272;178560
+13869_006;button_guide;archive;174272;178560
 13869_006_000;open_normal_close;ags;128;1600
 13869_006_001;open_normal_close;rhg;1728;64
 13869_006_002;text_color;ags;1792;11264
@@ -229627,7 +229627,7 @@ id;name;type;offset;size
 13870_003;shadow;tex;186304;2240
 13870_004;small_script_2;bbq;188544;320
 13870_005;small_script_1;bbq;188864;448
-13870_006;;archive;189312;178560
+13870_006;button_guide;archive;189312;178560
 13870_006_000;open_normal_close;ags;128;1600
 13870_006_001;open_normal_close;rhg;1728;64
 13870_006_002;text_color;ags;1792;11264
@@ -229651,7 +229651,7 @@ id;name;type;offset;size
 13871_003;shadow;tex;172224;2240
 13871_004;small_script_2;bbq;174464;320
 13871_005;small_script_1;bbq;174784;448
-13871_006;;archive;175232;178560
+13871_006;button_guide;archive;175232;178560
 13871_006_000;open_normal_close;ags;128;1600
 13871_006_001;open_normal_close;rhg;1728;64
 13871_006_002;text_color;ags;1792;11264
@@ -229675,7 +229675,7 @@ id;name;type;offset;size
 13872_003;shadow;tex;154048;2240
 13872_004;small_script_2;bbq;156288;320
 13872_005;small_script_1;bbq;156608;448
-13872_006;;archive;157056;178560
+13872_006;button_guide;archive;157056;178560
 13872_006_000;open_normal_close;ags;128;1600
 13872_006_001;open_normal_close;rhg;1728;64
 13872_006_002;text_color;ags;1792;11264
@@ -229699,7 +229699,7 @@ id;name;type;offset;size
 13873_003;shadow;tex;206656;2240
 13873_004;small_script_2;bbq;208896;320
 13873_005;small_script_1;bbq;209216;448
-13873_006;;archive;209664;178560
+13873_006;button_guide;archive;209664;178560
 13873_006_000;open_normal_close;ags;128;1600
 13873_006_001;open_normal_close;rhg;1728;64
 13873_006_002;text_color;ags;1792;11264
@@ -229723,7 +229723,7 @@ id;name;type;offset;size
 13874_003;shadow;tex;156608;2240
 13874_004;small_script_2;bbq;158848;320
 13874_005;small_script_1;bbq;159168;448
-13874_006;;archive;159616;178560
+13874_006;button_guide;archive;159616;178560
 13874_006_000;open_normal_close;ags;128;1600
 13874_006_001;open_normal_close;rhg;1728;64
 13874_006_002;text_color;ags;1792;11264
@@ -229747,7 +229747,7 @@ id;name;type;offset;size
 13875_003;shadow;tex;152832;2240
 13875_004;small_script_2;bbq;155072;320
 13875_005;small_script_1;bbq;155392;448
-13875_006;;archive;155840;178560
+13875_006;button_guide;archive;155840;178560
 13875_006_000;open_normal_close;ags;128;1600
 13875_006_001;open_normal_close;rhg;1728;64
 13875_006_002;text_color;ags;1792;11264
@@ -229771,7 +229771,7 @@ id;name;type;offset;size
 13876_003;shadow;tex;137408;2240
 13876_004;small_script_2;bbq;139648;320
 13876_005;small_script_1;bbq;139968;448
-13876_006;;archive;140416;178560
+13876_006;button_guide;archive;140416;178560
 13876_006_000;open_normal_close;ags;128;1600
 13876_006_001;open_normal_close;rhg;1728;64
 13876_006_002;text_color;ags;1792;11264
@@ -229795,7 +229795,7 @@ id;name;type;offset;size
 13877_003;shadow;tex;133632;2240
 13877_004;small_script_2;bbq;135872;320
 13877_005;small_script_1;bbq;136192;448
-13877_006;;archive;136640;178560
+13877_006;button_guide;archive;136640;178560
 13877_006_000;open_normal_close;ags;128;1600
 13877_006_001;open_normal_close;rhg;1728;64
 13877_006_002;text_color;ags;1792;11264
@@ -229819,7 +229819,7 @@ id;name;type;offset;size
 13878_003;shadow;tex;127616;2240
 13878_004;small_script_2;bbq;129856;320
 13878_005;small_script_1;bbq;130176;448
-13878_006;;archive;130624;178560
+13878_006;button_guide;archive;130624;178560
 13878_006_000;open_normal_close;ags;128;1600
 13878_006_001;open_normal_close;rhg;1728;64
 13878_006_002;text_color;ags;1792;11264
@@ -229843,7 +229843,7 @@ id;name;type;offset;size
 13879_003;shadow;tex;194176;2240
 13879_004;small_script_2;bbq;196416;320
 13879_005;small_script_1;bbq;196736;448
-13879_006;;archive;197184;178560
+13879_006;button_guide;archive;197184;178560
 13879_006_000;open_normal_close;ags;128;1600
 13879_006_001;open_normal_close;rhg;1728;64
 13879_006_002;text_color;ags;1792;11264
@@ -229867,7 +229867,7 @@ id;name;type;offset;size
 13880_003;shadow;tex;126336;2240
 13880_004;small_script_2;bbq;128576;320
 13880_005;small_script_1;bbq;128896;448
-13880_006;;archive;129344;178560
+13880_006;button_guide;archive;129344;178560
 13880_006_000;open_normal_close;ags;128;1600
 13880_006_001;open_normal_close;rhg;1728;64
 13880_006_002;text_color;ags;1792;11264
@@ -229891,7 +229891,7 @@ id;name;type;offset;size
 13881_003;shadow;tex;142848;2240
 13881_004;small_script_2;bbq;145088;320
 13881_005;small_script_1;bbq;145408;448
-13881_006;;archive;145856;178560
+13881_006;button_guide;archive;145856;178560
 13881_006_000;open_normal_close;ags;128;1600
 13881_006_001;open_normal_close;rhg;1728;64
 13881_006_002;text_color;ags;1792;11264
@@ -229915,7 +229915,7 @@ id;name;type;offset;size
 13882_003;shadow;tex;157888;2240
 13882_004;small_script_2;bbq;160128;320
 13882_005;small_script_1;bbq;160448;448
-13882_006;;archive;160896;178560
+13882_006;button_guide;archive;160896;178560
 13882_006_000;open_normal_close;ags;128;1600
 13882_006_001;open_normal_close;rhg;1728;64
 13882_006_002;text_color;ags;1792;11264
@@ -229939,7 +229939,7 @@ id;name;type;offset;size
 13883_003;shadow;tex;162112;2240
 13883_004;small_script_2;bbq;164352;320
 13883_005;small_script_1;bbq;164672;448
-13883_006;;archive;165120;178560
+13883_006;button_guide;archive;165120;178560
 13883_006_000;open_normal_close;ags;128;1600
 13883_006_001;open_normal_close;rhg;1728;64
 13883_006_002;text_color;ags;1792;11264
@@ -229963,7 +229963,7 @@ id;name;type;offset;size
 13884_003;shadow;tex;133120;2240
 13884_004;small_script_2;bbq;135360;320
 13884_005;small_script_1;bbq;135680;448
-13884_006;;archive;136128;178560
+13884_006;button_guide;archive;136128;178560
 13884_006_000;open_normal_close;ags;128;1600
 13884_006_001;open_normal_close;rhg;1728;64
 13884_006_002;text_color;ags;1792;11264
@@ -229987,7 +229987,7 @@ id;name;type;offset;size
 13885_003;shadow;tex;163584;2240
 13885_004;small_script_2;bbq;165824;320
 13885_005;small_script_1;bbq;166144;448
-13885_006;;archive;166592;178560
+13885_006;button_guide;archive;166592;178560
 13885_006_000;open_normal_close;ags;128;1600
 13885_006_001;open_normal_close;rhg;1728;64
 13885_006_002;text_color;ags;1792;11264
@@ -230011,7 +230011,7 @@ id;name;type;offset;size
 13886_003;shadow;tex;138368;2240
 13886_004;small_script_2;bbq;140608;320
 13886_005;small_script_1;bbq;140928;448
-13886_006;;archive;141376;178560
+13886_006;button_guide;archive;141376;178560
 13886_006_000;open_normal_close;ags;128;1600
 13886_006_001;open_normal_close;rhg;1728;64
 13886_006_002;text_color;ags;1792;11264
@@ -230035,7 +230035,7 @@ id;name;type;offset;size
 13887_003;shadow;tex;136384;2240
 13887_004;small_script_2;bbq;138624;320
 13887_005;small_script_1;bbq;138944;448
-13887_006;;archive;139392;178560
+13887_006;button_guide;archive;139392;178560
 13887_006_000;open_normal_close;ags;128;1600
 13887_006_001;open_normal_close;rhg;1728;64
 13887_006_002;text_color;ags;1792;11264
@@ -230059,7 +230059,7 @@ id;name;type;offset;size
 13888_003;shadow;tex;143744;2240
 13888_004;small_script_2;bbq;145984;320
 13888_005;small_script_1;bbq;146304;448
-13888_006;;archive;146752;178560
+13888_006;button_guide;archive;146752;178560
 13888_006_000;open_normal_close;ags;128;1600
 13888_006_001;open_normal_close;rhg;1728;64
 13888_006_002;text_color;ags;1792;11264
@@ -230083,7 +230083,7 @@ id;name;type;offset;size
 13889_003;shadow;tex;147904;2240
 13889_004;small_script_2;bbq;150144;320
 13889_005;small_script_1;bbq;150464;448
-13889_006;;archive;150912;178560
+13889_006;button_guide;archive;150912;178560
 13889_006_000;open_normal_close;ags;128;1600
 13889_006_001;open_normal_close;rhg;1728;64
 13889_006_002;text_color;ags;1792;11264
@@ -230107,7 +230107,7 @@ id;name;type;offset;size
 13890_003;shadow;tex;128640;2240
 13890_004;small_script_2;bbq;130880;320
 13890_005;small_script_1;bbq;131200;448
-13890_006;;archive;131648;178560
+13890_006;button_guide;archive;131648;178560
 13890_006_000;open_normal_close;ags;128;1600
 13890_006_001;open_normal_close;rhg;1728;64
 13890_006_002;text_color;ags;1792;11264
@@ -230131,7 +230131,7 @@ id;name;type;offset;size
 13891_003;shadow;tex;144832;2240
 13891_004;small_script_2;bbq;147072;320
 13891_005;small_script_1;bbq;147392;448
-13891_006;;archive;147840;178560
+13891_006;button_guide;archive;147840;178560
 13891_006_000;open_normal_close;ags;128;1600
 13891_006_001;open_normal_close;rhg;1728;64
 13891_006_002;text_color;ags;1792;11264
@@ -230155,7 +230155,7 @@ id;name;type;offset;size
 13892_003;shadow;tex;144192;2240
 13892_004;small_script_2;bbq;146432;320
 13892_005;small_script_1;bbq;146752;448
-13892_006;;archive;147200;178560
+13892_006;button_guide;archive;147200;178560
 13892_006_000;open_normal_close;ags;128;1600
 13892_006_001;open_normal_close;rhg;1728;64
 13892_006_002;text_color;ags;1792;11264
@@ -230179,7 +230179,7 @@ id;name;type;offset;size
 13893_003;shadow;tex;168512;2240
 13893_004;small_script_2;bbq;170752;320
 13893_005;small_script_1;bbq;171072;448
-13893_006;;archive;171520;178560
+13893_006;button_guide;archive;171520;178560
 13893_006_000;open_normal_close;ags;128;1600
 13893_006_001;open_normal_close;rhg;1728;64
 13893_006_002;text_color;ags;1792;11264
@@ -230203,7 +230203,7 @@ id;name;type;offset;size
 13894_003;shadow;tex;169216;2240
 13894_004;small_script_2;bbq;171456;320
 13894_005;small_script_1;bbq;171776;448
-13894_006;;archive;172224;178560
+13894_006;button_guide;archive;172224;178560
 13894_006_000;open_normal_close;ags;128;1600
 13894_006_001;open_normal_close;rhg;1728;64
 13894_006_002;text_color;ags;1792;11264
@@ -230227,7 +230227,7 @@ id;name;type;offset;size
 13895_003;shadow;tex;171136;2240
 13895_004;small_script_2;bbq;173376;320
 13895_005;small_script_1;bbq;173696;448
-13895_006;;archive;174144;178560
+13895_006;button_guide;archive;174144;178560
 13895_006_000;open_normal_close;ags;128;1600
 13895_006_001;open_normal_close;rhg;1728;64
 13895_006_002;text_color;ags;1792;11264
@@ -230251,7 +230251,7 @@ id;name;type;offset;size
 13896_003;shadow;tex;127936;2240
 13896_004;small_script_2;bbq;130176;320
 13896_005;small_script_1;bbq;130496;448
-13896_006;;archive;130944;178560
+13896_006;button_guide;archive;130944;178560
 13896_006_000;open_normal_close;ags;128;1600
 13896_006_001;open_normal_close;rhg;1728;64
 13896_006_002;text_color;ags;1792;11264
@@ -230275,7 +230275,7 @@ id;name;type;offset;size
 13897_003;shadow;tex;166848;2240
 13897_004;small_script_2;bbq;169088;320
 13897_005;small_script_1;bbq;169408;448
-13897_006;;archive;169856;178560
+13897_006;button_guide;archive;169856;178560
 13897_006_000;open_normal_close;ags;128;1600
 13897_006_001;open_normal_close;rhg;1728;64
 13897_006_002;text_color;ags;1792;11264
@@ -230299,7 +230299,7 @@ id;name;type;offset;size
 13898_003;shadow;tex;185344;2240
 13898_004;small_script_2;bbq;187584;320
 13898_005;small_script_1;bbq;187904;448
-13898_006;;archive;188352;178560
+13898_006;button_guide;archive;188352;178560
 13898_006_000;open_normal_close;ags;128;1600
 13898_006_001;open_normal_close;rhg;1728;64
 13898_006_002;text_color;ags;1792;11264
@@ -230323,7 +230323,7 @@ id;name;type;offset;size
 13899_003;shadow;tex;130112;2240
 13899_004;small_script_2;bbq;132352;320
 13899_005;small_script_1;bbq;132672;448
-13899_006;;archive;133120;178560
+13899_006;button_guide;archive;133120;178560
 13899_006_000;open_normal_close;ags;128;1600
 13899_006_001;open_normal_close;rhg;1728;64
 13899_006_002;text_color;ags;1792;11264
@@ -230347,7 +230347,7 @@ id;name;type;offset;size
 13900_003;shadow;tex;189440;2240
 13900_004;small_script_2;bbq;191680;320
 13900_005;small_script_1;bbq;192000;448
-13900_006;;archive;192448;178560
+13900_006;button_guide;archive;192448;178560
 13900_006_000;open_normal_close;ags;128;1600
 13900_006_001;open_normal_close;rhg;1728;64
 13900_006_002;text_color;ags;1792;11264
@@ -230371,7 +230371,7 @@ id;name;type;offset;size
 13901_003;shadow;tex;132288;2240
 13901_004;small_script_2;bbq;134528;320
 13901_005;small_script_1;bbq;134848;448
-13901_006;;archive;135296;178560
+13901_006;button_guide;archive;135296;178560
 13901_006_000;open_normal_close;ags;128;1600
 13901_006_001;open_normal_close;rhg;1728;64
 13901_006_002;text_color;ags;1792;11264
@@ -230395,7 +230395,7 @@ id;name;type;offset;size
 13902_003;shadow;tex;161664;2240
 13902_004;small_script_2;bbq;163904;320
 13902_005;small_script_1;bbq;164224;448
-13902_006;;archive;164672;178560
+13902_006;button_guide;archive;164672;178560
 13902_006_000;open_normal_close;ags;128;1600
 13902_006_001;open_normal_close;rhg;1728;64
 13902_006_002;text_color;ags;1792;11264
@@ -230419,7 +230419,7 @@ id;name;type;offset;size
 13903_003;shadow;tex;176384;2240
 13903_004;small_script_2;bbq;178624;320
 13903_005;small_script_1;bbq;178944;448
-13903_006;;archive;179392;178560
+13903_006;button_guide;archive;179392;178560
 13903_006_000;open_normal_close;ags;128;1600
 13903_006_001;open_normal_close;rhg;1728;64
 13903_006_002;text_color;ags;1792;11264
@@ -230443,7 +230443,7 @@ id;name;type;offset;size
 13904_003;shadow;tex;162560;2240
 13904_004;small_script_2;bbq;164800;320
 13904_005;small_script_1;bbq;165120;448
-13904_006;;archive;165568;178560
+13904_006;button_guide;archive;165568;178560
 13904_006_000;open_normal_close;ags;128;1600
 13904_006_001;open_normal_close;rhg;1728;64
 13904_006_002;text_color;ags;1792;11264
@@ -230467,7 +230467,7 @@ id;name;type;offset;size
 13905_003;shadow;tex;145024;2240
 13905_004;small_script_2;bbq;147264;320
 13905_005;small_script_1;bbq;147584;448
-13905_006;;archive;148032;178560
+13905_006;button_guide;archive;148032;178560
 13905_006_000;open_normal_close;ags;128;1600
 13905_006_001;open_normal_close;rhg;1728;64
 13905_006_002;text_color;ags;1792;11264
@@ -230491,7 +230491,7 @@ id;name;type;offset;size
 13906_003;shadow;tex;196544;2240
 13906_004;small_script_2;bbq;198784;320
 13906_005;small_script_1;bbq;199104;448
-13906_006;;archive;199552;178560
+13906_006;button_guide;archive;199552;178560
 13906_006_000;open_normal_close;ags;128;1600
 13906_006_001;open_normal_close;rhg;1728;64
 13906_006_002;text_color;ags;1792;11264
@@ -230515,7 +230515,7 @@ id;name;type;offset;size
 13907_003;shadow;tex;147328;2240
 13907_004;small_script_2;bbq;149568;320
 13907_005;small_script_1;bbq;149888;448
-13907_006;;archive;150336;178560
+13907_006;button_guide;archive;150336;178560
 13907_006_000;open_normal_close;ags;128;1600
 13907_006_001;open_normal_close;rhg;1728;64
 13907_006_002;text_color;ags;1792;11264
@@ -230539,7 +230539,7 @@ id;name;type;offset;size
 13908_003;shadow;tex;143808;2240
 13908_004;small_script_2;bbq;146048;320
 13908_005;small_script_1;bbq;146368;448
-13908_006;;archive;146816;178560
+13908_006;button_guide;archive;146816;178560
 13908_006_000;open_normal_close;ags;128;1600
 13908_006_001;open_normal_close;rhg;1728;64
 13908_006_002;text_color;ags;1792;11264
@@ -230563,7 +230563,7 @@ id;name;type;offset;size
 13909_003;shadow;tex;128832;2240
 13909_004;small_script_2;bbq;131072;320
 13909_005;small_script_1;bbq;131392;448
-13909_006;;archive;131840;178560
+13909_006;button_guide;archive;131840;178560
 13909_006_000;open_normal_close;ags;128;1600
 13909_006_001;open_normal_close;rhg;1728;64
 13909_006_002;text_color;ags;1792;11264
@@ -230587,7 +230587,7 @@ id;name;type;offset;size
 13910_003;shadow;tex;124992;2240
 13910_004;small_script_2;bbq;127232;320
 13910_005;small_script_1;bbq;127552;448
-13910_006;;archive;128000;178560
+13910_006;button_guide;archive;128000;178560
 13910_006_000;open_normal_close;ags;128;1600
 13910_006_001;open_normal_close;rhg;1728;64
 13910_006_002;text_color;ags;1792;11264
@@ -230611,7 +230611,7 @@ id;name;type;offset;size
 13911_003;shadow;tex;119168;2240
 13911_004;small_script_2;bbq;121408;320
 13911_005;small_script_1;bbq;121728;448
-13911_006;;archive;122176;178560
+13911_006;button_guide;archive;122176;178560
 13911_006_000;open_normal_close;ags;128;1600
 13911_006_001;open_normal_close;rhg;1728;64
 13911_006_002;text_color;ags;1792;11264
@@ -230635,7 +230635,7 @@ id;name;type;offset;size
 13912_003;shadow;tex;183680;2240
 13912_004;small_script_2;bbq;185920;320
 13912_005;small_script_1;bbq;186240;448
-13912_006;;archive;186688;178560
+13912_006;button_guide;archive;186688;178560
 13912_006_000;open_normal_close;ags;128;1600
 13912_006_001;open_normal_close;rhg;1728;64
 13912_006_002;text_color;ags;1792;11264
@@ -230659,7 +230659,7 @@ id;name;type;offset;size
 13913_003;shadow;tex;118016;2240
 13913_004;small_script_2;bbq;120256;320
 13913_005;small_script_1;bbq;120576;448
-13913_006;;archive;121024;178560
+13913_006;button_guide;archive;121024;178560
 13913_006_000;open_normal_close;ags;128;1600
 13913_006_001;open_normal_close;rhg;1728;64
 13913_006_002;text_color;ags;1792;11264
@@ -230683,7 +230683,7 @@ id;name;type;offset;size
 13914_003;shadow;tex;133952;2240
 13914_004;small_script_2;bbq;136192;320
 13914_005;small_script_1;bbq;136512;448
-13914_006;;archive;136960;178560
+13914_006;button_guide;archive;136960;178560
 13914_006_000;open_normal_close;ags;128;1600
 13914_006_001;open_normal_close;rhg;1728;64
 13914_006_002;text_color;ags;1792;11264
@@ -230707,7 +230707,7 @@ id;name;type;offset;size
 13915_003;shadow;tex;148992;2240
 13915_004;small_script_2;bbq;151232;320
 13915_005;small_script_1;bbq;151552;448
-13915_006;;archive;152000;178560
+13915_006;button_guide;archive;152000;178560
 13915_006_000;open_normal_close;ags;128;1600
 13915_006_001;open_normal_close;rhg;1728;64
 13915_006_002;text_color;ags;1792;11264
@@ -230731,7 +230731,7 @@ id;name;type;offset;size
 13916_003;shadow;tex;152192;2240
 13916_004;small_script_2;bbq;154432;320
 13916_005;small_script_1;bbq;154752;448
-13916_006;;archive;155200;178560
+13916_006;button_guide;archive;155200;178560
 13916_006_000;open_normal_close;ags;128;1600
 13916_006_001;open_normal_close;rhg;1728;64
 13916_006_002;text_color;ags;1792;11264
@@ -230755,7 +230755,7 @@ id;name;type;offset;size
 13917_003;shadow;tex;124352;2240
 13917_004;small_script_2;bbq;126592;320
 13917_005;small_script_1;bbq;126912;448
-13917_006;;archive;127360;178560
+13917_006;button_guide;archive;127360;178560
 13917_006_000;open_normal_close;ags;128;1600
 13917_006_001;open_normal_close;rhg;1728;64
 13917_006_002;text_color;ags;1792;11264
@@ -230779,7 +230779,7 @@ id;name;type;offset;size
 13918_003;shadow;tex;153600;2240
 13918_004;small_script_2;bbq;155840;320
 13918_005;small_script_1;bbq;156160;448
-13918_006;;archive;156608;178560
+13918_006;button_guide;archive;156608;178560
 13918_006_000;open_normal_close;ags;128;1600
 13918_006_001;open_normal_close;rhg;1728;64
 13918_006_002;text_color;ags;1792;11264
@@ -230803,7 +230803,7 @@ id;name;type;offset;size
 13919_003;shadow;tex;129600;2240
 13919_004;small_script_2;bbq;131840;320
 13919_005;small_script_1;bbq;132160;448
-13919_006;;archive;132608;178560
+13919_006;button_guide;archive;132608;178560
 13919_006_000;open_normal_close;ags;128;1600
 13919_006_001;open_normal_close;rhg;1728;64
 13919_006_002;text_color;ags;1792;11264
@@ -230827,7 +230827,7 @@ id;name;type;offset;size
 13920_003;shadow;tex;126720;2240
 13920_004;small_script_2;bbq;128960;320
 13920_005;small_script_1;bbq;129280;448
-13920_006;;archive;129728;178560
+13920_006;button_guide;archive;129728;178560
 13920_006_000;open_normal_close;ags;128;1600
 13920_006_001;open_normal_close;rhg;1728;64
 13920_006_002;text_color;ags;1792;11264
@@ -230851,7 +230851,7 @@ id;name;type;offset;size
 13921_003;shadow;tex;133888;2240
 13921_004;small_script_2;bbq;136128;320
 13921_005;small_script_1;bbq;136448;448
-13921_006;;archive;136896;178560
+13921_006;button_guide;archive;136896;178560
 13921_006_000;open_normal_close;ags;128;1600
 13921_006_001;open_normal_close;rhg;1728;64
 13921_006_002;text_color;ags;1792;11264
@@ -230875,7 +230875,7 @@ id;name;type;offset;size
 13922_003;shadow;tex;138304;2240
 13922_004;small_script_2;bbq;140544;320
 13922_005;small_script_1;bbq;140864;448
-13922_006;;archive;141312;178560
+13922_006;button_guide;archive;141312;178560
 13922_006_000;open_normal_close;ags;128;1600
 13922_006_001;open_normal_close;rhg;1728;64
 13922_006_002;text_color;ags;1792;11264
@@ -230899,7 +230899,7 @@ id;name;type;offset;size
 13923_003;shadow;tex;120064;2240
 13923_004;small_script_2;bbq;122304;320
 13923_005;small_script_1;bbq;122624;448
-13923_006;;archive;123072;178560
+13923_006;button_guide;archive;123072;178560
 13923_006_000;open_normal_close;ags;128;1600
 13923_006_001;open_normal_close;rhg;1728;64
 13923_006_002;text_color;ags;1792;11264
@@ -230923,7 +230923,7 @@ id;name;type;offset;size
 13924_003;shadow;tex;135936;2240
 13924_004;small_script_2;bbq;138176;320
 13924_005;small_script_1;bbq;138496;448
-13924_006;;archive;138944;178560
+13924_006;button_guide;archive;138944;178560
 13924_006_000;open_normal_close;ags;128;1600
 13924_006_001;open_normal_close;rhg;1728;64
 13924_006_002;text_color;ags;1792;11264
@@ -230947,7 +230947,7 @@ id;name;type;offset;size
 13925_003;shadow;tex;135616;2240
 13925_004;small_script_2;bbq;137856;320
 13925_005;small_script_1;bbq;138176;448
-13925_006;;archive;138624;178560
+13925_006;button_guide;archive;138624;178560
 13925_006_000;open_normal_close;ags;128;1600
 13925_006_001;open_normal_close;rhg;1728;64
 13925_006_002;text_color;ags;1792;11264
@@ -230971,7 +230971,7 @@ id;name;type;offset;size
 13926_003;shadow;tex;158400;2240
 13926_004;small_script_2;bbq;160640;320
 13926_005;small_script_1;bbq;160960;448
-13926_006;;archive;161408;178560
+13926_006;button_guide;archive;161408;178560
 13926_006_000;open_normal_close;ags;128;1600
 13926_006_001;open_normal_close;rhg;1728;64
 13926_006_002;text_color;ags;1792;11264
@@ -230995,7 +230995,7 @@ id;name;type;offset;size
 13927_003;shadow;tex;159296;2240
 13927_004;small_script_2;bbq;161536;320
 13927_005;small_script_1;bbq;161856;448
-13927_006;;archive;162304;178560
+13927_006;button_guide;archive;162304;178560
 13927_006_000;open_normal_close;ags;128;1600
 13927_006_001;open_normal_close;rhg;1728;64
 13927_006_002;text_color;ags;1792;11264
@@ -231019,7 +231019,7 @@ id;name;type;offset;size
 13928_003;shadow;tex;160832;2240
 13928_004;small_script_2;bbq;163072;320
 13928_005;small_script_1;bbq;163392;448
-13928_006;;archive;163840;178560
+13928_006;button_guide;archive;163840;178560
 13928_006_000;open_normal_close;ags;128;1600
 13928_006_001;open_normal_close;rhg;1728;64
 13928_006_002;text_color;ags;1792;11264
@@ -231043,7 +231043,7 @@ id;name;type;offset;size
 13929_003;shadow;tex;119040;2240
 13929_004;small_script_2;bbq;121280;320
 13929_005;small_script_1;bbq;121600;448
-13929_006;;archive;122048;178560
+13929_006;button_guide;archive;122048;178560
 13929_006_000;open_normal_close;ags;128;1600
 13929_006_001;open_normal_close;rhg;1728;64
 13929_006_002;text_color;ags;1792;11264
@@ -231067,7 +231067,7 @@ id;name;type;offset;size
 13930_003;shadow;tex;155840;2240
 13930_004;small_script_2;bbq;158080;320
 13930_005;small_script_1;bbq;158400;448
-13930_006;;archive;158848;178560
+13930_006;button_guide;archive;158848;178560
 13930_006_000;open_normal_close;ags;128;1600
 13930_006_001;open_normal_close;rhg;1728;64
 13930_006_002;text_color;ags;1792;11264
@@ -231091,7 +231091,7 @@ id;name;type;offset;size
 13931_003;shadow;tex;185344;2240
 13931_004;small_script_2;bbq;187584;320
 13931_005;small_script_1;bbq;187904;448
-13931_006;;archive;188352;178560
+13931_006;button_guide;archive;188352;178560
 13931_006_000;open_normal_close;ags;128;1600
 13931_006_001;open_normal_close;rhg;1728;64
 13931_006_002;text_color;ags;1792;11264
@@ -231149,7 +231149,7 @@ id;name;type;offset;size
 13933_036;main;rhg;497280;11712
 13933_037;main;rhg;508992;11712
 13933_038;;empty;520704;0
-13933_039;;archive;520704;178560
+13933_039;button_guide;archive;520704;178560
 13933_039_000;open_normal_close;ags;128;1600
 13933_039_001;open_normal_close;rhg;1728;64
 13933_039_002;text_color;ags;1792;11264
@@ -231226,7 +231226,7 @@ id;name;type;offset;size
 13938_001;sounds;phd;406784;6912
 13939;ui_jp;empty;499306496;0
 13940;ui_en;archive;499306496;2725376
-13940_000;;archive;448;1110336
+13940_000;ability_points;archive;448;1110336
 13940_000_000;icon_chara_name_customize_name;ags;320;10624
 13940_000_001;icon_chara_name_customize_name;rhg;10944;9472
 13940_000_002;thumb_s_question_notuse;ags;20416;45312
@@ -231411,7 +231411,7 @@ id;name;type;offset;size
 13940_107;position;ags;2713152;8896
 13940_108;position_jp;rhg;2722048;3328
 13941;ui_es;archive;502032384;2735232
-13941_000;;archive;448;1115072
+13941_000;ability_points;archive;448;1115072
 13941_000_000;icon_chara_name_customize_name;ags;320;10624
 13941_000_001;icon_chara_name_customize_name;rhg;10944;9472
 13941_000_002;thumb_s_question_notuse;ags;20416;45312
@@ -231596,7 +231596,7 @@ id;name;type;offset;size
 13941_107;position;ags;2723008;8896
 13941_108;position_jp;rhg;2731904;3328
 13942;ui_fr;archive;504768512;2748224
-13942_000;;archive;448;1122816
+13942_000;ability_points;archive;448;1122816
 13942_000_000;icon_chara_name_customize_name;ags;320;10624
 13942_000_001;icon_chara_name_customize_name;rhg;10944;9472
 13942_000_002;thumb_s_question_notuse;ags;20416;45312
@@ -231781,7 +231781,7 @@ id;name;type;offset;size
 13942_107;position;ags;2736000;8896
 13942_108;position_jp;rhg;2744896;3328
 13943;ui_de;archive;507516928;2729600
-13943_000;;archive;448;1114560
+13943_000;ability_points;archive;448;1114560
 13943_000_000;icon_chara_name_customize_name;ags;320;10624
 13943_000_001;icon_chara_name_customize_name;rhg;10944;9472
 13943_000_002;thumb_s_question_notuse;ags;20416;45312
@@ -231966,7 +231966,7 @@ id;name;type;offset;size
 13943_107;position;ags;2717376;8896
 13943_108;position_jp;rhg;2726272;3328
 13944;ui_it;archive;510246912;2743616
-13944_000;;archive;448;1123456
+13944_000;ability_points;archive;448;1123456
 13944_000_000;icon_chara_name_customize_name;ags;320;10624
 13944_000_001;icon_chara_name_customize_name;rhg;10944;9472
 13944_000_002;thumb_s_question_notuse;ags;20416;45312
@@ -232181,7 +232181,7 @@ id;name;type;offset;size
 13951_009;main;rhg;97728;11712
 13951_010;main;rhg;109440;11712
 13951_011;;empty;121152;0
-13951_012;;archive;121152;178560
+13951_012;button_guide;archive;121152;178560
 13951_012_000;open_normal_close;ags;128;1600
 13951_012_001;open_normal_close;rhg;1728;64
 13951_012_002;text_color;ags;1792;11264
@@ -232833,4 +232833,4 @@ id;name;type;offset;size
 14095;supreme_kai_world_background;archive;521086976;24714
 14095_000;stage_thumb_l;ags;64;448
 14095_001;stage_thumb_l_jp;rhg;512;47488
-14096;;padding;521113600;109051904
+14096;umd_padding;padding;521113600;109051904

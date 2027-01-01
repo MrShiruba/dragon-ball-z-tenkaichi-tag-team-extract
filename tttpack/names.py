@@ -150,8 +150,10 @@ _SHOWN = [
 def shown(label):
     """Output name of an entry label, e.g. 'sm_hud_picoro' -> 'piccolo'."""
     from . import official
-    if not label or label == "extra":       # 14096 "extra" = the UMD filler: no name
+    if not label:
         return None
+    if label == "extra":                    # 14096 "extra" = the UMD filler
+        return "umd_padding"
     lang = re.search(r"_(jp|en|es|fr|de|it)$", label)
     label = label[:lang.start()] if lang else label
     for pattern, make in _SHOWN:
@@ -183,6 +185,7 @@ EFFECT_COMMON = 495
 # A part is named only if its type / size is the one seen, in case a language differs.
 SYSTEM_PARTS = {
     6: ("button_icons", "tex"),          # the button icons of the font (U+FF67 + k)
+    7: ("game_logo", "png"),             # logo of the release (JP: Dragon Ball Tag VS)
     8: ("loading_screen", "tex"),        # "Dragon Ball Tag VS" logo, "Now Loading"
     11: ("loading_parts", "tex"),        # leaves, digits, D-point gauge of the loading screen
     48: ("aura", "tex"), 49: ("aura_colors", "tex"), 51: ("beam", "tex"),
@@ -276,6 +279,8 @@ def system_part(index, path, data):
         return name if texture.decode(data) else None
     if kind == ".dbes":
         return name if data[:4] == b"DBES" else None
+    if kind == "png":
+        return name if data[:8] == b"\x89PNG\r\n\x1a\n" else None
     if kind == "list":
         count = struct.unpack_from("<I", data)[0] if len(data) >= 4 else -1
         return name if 0 < count and 4 + 12 * count <= len(data) else None

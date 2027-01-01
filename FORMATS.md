@@ -350,6 +350,29 @@ Checked on the images of the training menu; the other menus are named the same w
   フィールドイベント開始 "field event start").
 - `sounds.phd` + `sounds.pbd`: a sound bank inside an archive.
 
+## Sub-archives named from their content — tttpack/archive.py `folder_label`
+
+Sub-archives the community lists leave unnamed are named from what they hold; the same
+groups come back in every screen that uses them:
+
+| Name | Content |
+|---|---|
+| `sounds` | only a sound bank (`.pbd` + `.phd`) |
+| `button_guide` | help bar: button icons, 決定 戻る キャンセル 次へ 閉じる |
+| `character_select` | the 144 character icons, portraits and names |
+| `stage_select` | stage frames, names and thumbnails |
+| `ability_points` | アビリティリミット (ability limit), キャラクターDポイント, digits, gauges |
+| `player_slots` | 1P..4P, COM, OK!, team colour bars |
+| `dpoint_counter` | the D-point gauge and its digits |
+| `player_name` | the player name bar |
+| `loading_scene` | animated waiting scene (kid Trunks and Vegeta, Bulma in the lab) |
+| `guide_screens` | screenshots of the customize screens |
+| `skill_model` | model (+ textures, animations) in part 492..494 of a character |
+| `drain_life_effect` | part 495 / 010 of a character: only in the four characters with a "Drain Life" special move (Android 19, Dr. Gero, Cell 1st and 2nd form) |
+
+Also named: part 7 of the system archives, `game_logo` (PNG logo of the release), and
+entry 14096, `umd_padding`.
+
 ## Mode tables of the language menus — tttpack/names.py `MODE_PARTS`
 
 - 100 Battles (`menu_battle_100_*`) part 0 `course_layout` (13-word cells with links
@@ -408,8 +431,10 @@ A bank is two parts side by side, written as they are stored: the libsndp `PPHD`
 the samples: position in the `.pbd`, size, sample rate) and the samples (`.pbd`: PSX
 ADPCM, mono, no names). The PPVA table's count field is the last slot number (96 for
 the 97 slots of a character's bank, 84 for the 85 of the battle bank 13267).
-kastomd's Editor_indice_Py names the slots of these two kinds of banks (sfx_ch.txt:
-hurt_1_normal, melee_1_combo, sonic_sway...; sfx_bt.txt).
+kastomd's Editor_indice_Py names the slots of these two kinds of banks
+(tttpack/data/editor_indice_py/sfx_ch.txt: hurt_1_normal, melee_1_combo, sonic_sway...;
+sfx_bt.txt), numbered from 1; the extraction does not use them. vgmstream plays the
+`.phd` + `.pbd` pair.
 
 ## Differences between releases — tools/compare_packfiles.py
 

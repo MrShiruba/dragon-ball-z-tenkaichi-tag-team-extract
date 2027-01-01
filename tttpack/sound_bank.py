@@ -1,5 +1,5 @@
 """
-Sound effect banks (libsndp "PPHD"): every sample is written as a .vag (split_vags).
+Sound effect banks (libsndp "PPHD"), written as stored: .pbd (sample data) + .phd (header).
 
 A bank is two consecutive parts of a big-endian nested archive (see text.split_archive):
     part i     sample data: PSX ADPCM (16-byte frames), every sample starts with a
@@ -21,9 +21,6 @@ Where the banks are:
     13938                  Dragon Walker (story map)
     0, sub-entries 0/1     another bank inside the first entry
 """
-import functools
-import os
-import re
 import struct
 
 from .text import split_archive
@@ -68,47 +65,3 @@ def sound_bank_pair(data):
     if parts and len(parts) == 2 and parts[1][:4] == b"PPHD" and read_samples(parts[1]):
         return parts[0], parts[1]
     return None
-
-
-def vag(data, rate, name=b""):
-    """A .vag file (Sony "VAGp", mono): a 48-byte header in front of the same ADPCM bytes,
-    nothing re-encoded. Header (big-endian): "VAGp", version 0x20, 0, data size, sample
-    rate, 12 zero bytes, 16-byte name."""
-    return (b"VAGp" + struct.pack(">4I", 0x20, 0, len(data), rate) + bytes(12)
-            + name[:16].ljust(16, b"\0") + data)
-
-
-def slot_count(header):
-    va = struct.unpack_from("<I", header, 0x18)[0]
-    return struct.unpack_from("<I", header, va + 0x14)[0] + 1
-
-
-@functools.lru_cache(maxsize=None)
-def _sample_names(list_name):
-    """{slot: name} from a list of kastomd's Editor_indice_Py ("97-61: 096_skill_005_8.vag",
-    numbered from 1, over every slot of the bank's table)."""
-    names = {}
-    path = os.path.join(os.path.dirname(__file__), "data", "editor_indice_py", list_name)
-    with open(path, encoding="utf-8-sig") as f:
-        for line in f:
-            m = re.match(r"\s*(\d+)-[0-9A-Fa-f]+:\s*\d+_(.+?)\.vag\s*$", line)
-            if m:
-                names[int(m.group(1)) - 1] = re.sub(r"[^a-z0-9]+", "_", m.group(2).lower()).strip("_")
-    return names
-
-
-# banks told apart by their slot count, as kastomd's tool does: 97 = a battle
-# character's bank (hurt, melee, special states, skills...), 85 = the battle bank 13267
-SAMPLE_NAMES = {97: "sfx_ch.txt", 85: "sfx_bt.txt"}
-
-
-def split_vags(body, header):
-    """[(slot, name or None, .vag bytes)] for the samples of a bank (.pbd data, .phd
-    header)."""
-    out = []
-    count = slot_count(header) if read_samples(header) is not None else 0
-    names = _sample_names(SAMPLE_NAMES[count]) if count in SAMPLE_NAMES else {}
-    for slot, offset, rate, size in read_samples(header) or ():
-        if offset + size <= len(body):
-            out.append((slot, names.get(slot), vag(body[offset:offset + size], rate, b"%03d" % slot)))
-    return out

@@ -231,6 +231,45 @@ def roster_portraits(plain):
     return found
 
 
+# Sub-archives the lists leave unnamed, named from what they hold. Menu groups: by the
+# names of their animations (.ags), the same groups in every screen that uses them.
+MENU_GROUPS = (
+    ({"open_normal_close", "text_color", "text"}, "button_guide"),   # help bar: buttons + 決定 戻る...
+    ({"chara"}, "character_select"),            # 144 character icons, portraits, names
+    ({"stage_select_frame"}, "stage_select"),
+    ({"ability_m"}, "ability_points"),          # アビリティリミット, キャラクターDポイント
+    ({"on_off", "com"}, "player_slots"),        # 1P..4P, COM, OK!, team colour bars
+    ({"position_b_position_a_dpoint"}, "dpoint_counter"),
+    ({"head_guide", "open_normal"}, "loading_scene"),   # animated waiting scene
+)
+
+
+def folder_label(data, index, path):
+    """Name of an unnamed sub-archive, from its content (None if nothing clear)."""
+    children = [unwrap_zlib(p) if unwrap_zlib(p) is not None else p for p in parts(data)]
+    filled = [c for c in children if c]
+    if not filled:
+        return None                             # nothing inside: no folder is written
+    if len(filled) == 2 and filled[1][:4] == b"PPHD":
+        return "sounds"
+    anims = {identify.ags_name(c) for c in filled if c[:4] == b"AGS\0"} - {None}
+    if anims == {"name_playername"}:
+        return "player_name"
+    if anims == {"bg"}:
+        return "guide_screens"                  # screenshots of the customize screens
+    for needed, label in MENU_GROUPS:
+        if needed <= anims:
+            return label
+    if index is not None and 1427 <= index <= 1776 and len(path) == 2:
+        if path[0] in (492, 493, 494) and path[1] == 0:
+            return "skill_model"                # model (+ textures, animations) of a special move
+        if path == (495, 10):
+            # only in the characters with a "Drain Life" special move (Android 19, Dr. Gero,
+            # Cell 1st and 2nd form): empty in every other character
+            return "drain_life_effect"
+    return None
+
+
 def unpack(data, folder, prefix, depth=0, types=None, png=True, index=None, path=(), root=None,
            counts=()):
     """Write the parts of an archive below folder.
@@ -284,6 +323,8 @@ def unpack(data, folder, prefix, depth=0, types=None, png=True, index=None, path
                 lang = _language_slot(plain, k)
                 if label and lang:
                     label += "_" + lang
+        if not label and parts(plain[k]):
+            label = folder_label(plain[k], index, path + (k,))
         name = "%s_%s" % (prefix_k, label) if label else prefix_k
         # Sound bank = sample data + its "PPHD" header in the next part: written as
         # NAME.pbd + NAME.phd (the names vgmstream expects), both named after the data part

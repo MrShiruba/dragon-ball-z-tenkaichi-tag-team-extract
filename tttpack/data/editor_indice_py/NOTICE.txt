@@ -12,4 +12,5 @@ Editor_indice_Py by kastomd, https://github.com/kastomd/Editor_indice_Py
     sfx_bt.txt                app_md/windows/scr/       samples of the battle sound bank (85)
 
 Their numbering starts at 1; ttt-unpack (tttpack/names.py) reads them and converts
-to the 0-based PACKFILE / part / sample numbers it uses.
+to the 0-based PACKFILE / part / line numbers it uses. sfx_ch.txt and sfx_bt.txt are
+not used by the extraction (the sound banks stay .phd + .pbd).

@@ -17,7 +17,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from tttpack import archive, audio_map, cman, effect, identify, layout, names, pgd, sound_bank, unlocks  # noqa: E402,E501
+from tttpack import archive, audio_map, cman, effect, identify, layout, names, pgd, unlocks  # noqa: E402,E501
 from tttpack.packfile import KEY, PackFile, align                                         # noqa: E402
 
 
@@ -99,27 +99,20 @@ class Formats(unittest.TestCase):
         self.assertEqual(pgd._decrypt_block(keys, cipher), plain)
         self.assertIsNone(pgd.decrypt(b"\0PGD" + bytes(0x100)))
 
-    def test_vag(self):
-        header = bytearray(0x40)
-        header[:4] = b"PPHD"
-        struct.pack_into("<I", header, 0x18, 0x10)       # PPVA at 0x10
-        header[0x10:0x14] = b"PPVA"
-        struct.pack_into("<I", header, 0x24, 0)          # last slot 0: one sample
-        struct.pack_into("<4I", header, 0x30, 0, 22050, 32, 0xFFFFFFFF)
-        (slot, label, data), = sound_bank.split_vags(bytes(32), bytes(header))
-        self.assertIsNone(label)                         # 1 slot: no name list
-        self.assertEqual(data[:4], b"VAGp")
-        self.assertEqual(struct.unpack_from(">II", data, 12), (32, 22050))
-        self.assertEqual(len(data), 48 + 32)
-
-    def test_sample_names(self):
-        names_ch = sound_bank._sample_names("sfx_ch.txt")
-        self.assertEqual((len(names_ch), names_ch[0], names_ch[32]), (97, "hurt_1_normal", "sonic_sway"))
-        self.assertEqual(sound_bank._sample_names("sfx_bt.txt")[6], "strong_whiffed_hit_1")
-
     def test_ags_name(self):
         ags = b"AGS\0" + bytes(12) + b"00_open\0WINDOW\0BUTTON_01\0\0"
         self.assertEqual(identify.ags_name(ags), "window_button")
+
+    def test_folder_label(self):
+        def arc(items):
+            offsets, body = [], b""
+            for item in items:
+                offsets.append(64 + len(body))
+                body += item + bytes(-len(item) % 64)
+            head = struct.pack(">I%dI" % (len(items) + 1), len(items), *offsets, 64 + len(body))
+            return head + bytes(64 - len(head)) + body
+        self.assertEqual(archive.folder_label(arc([b"\1" * 16, b"PPHD" + bytes(60)]), 24, (0,)), "sounds")
+        self.assertEqual(archive.folder_label(arc([b""]), 1427, (495, 10)), None)
 
     def test_language_slots(self):
         from tttpack.archive import _language_slot
